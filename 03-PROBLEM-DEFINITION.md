@@ -83,3 +83,126 @@ NEED STATEMENT: A Scribble bot/ Doodling bot
 - Reliable movement
 - Good drawing accuracy
 - Easy maintenance
+
+
+3.3 IDENTIFYING CLIENT'S OBJECTIVES 
+
+
+# IDENTIFYING CLIENT OBJECTIVES
+
+## 1. Client Identification
+
+The main clients/users of the Scribble Bot are students, teachers, hobbyists, artists, and users who require an automated system for drawing and writing.
+
+The project is designed to understand their needs and provide a simple, affordable, accurate, and programmable drawing solution.
+
+---
+
+## 2. Client Objectives
+
+| Sl. No. | Client Objective | Requirement / Need |
+|---:|---|---|
+| 1 | Reduce manual effort | Automate drawing and writing to reduce the effort required for manual work. |
+| 2 | Save time | Automatically draw repeated patterns, shapes, letters, and numbers. |
+| 3 | Improve drawing consistency | Maintain stable movement and consistent pen contact while drawing. |
+| 4 | Automate drawing | Use programmed movement commands to automatically draw on paper. |
+| 5 | Draw geometric shapes | Provide the ability to draw programmed geometric shapes. |
+| 6 | Write letters and numbers | Allow the robot to write letters and numbers using suitable programmed paths. |
+| 7 | Easy programming | Use Arduino IDE or compatible programming software for programming and modification. |
+| 8 | Easy operation | Provide a simple system that can be operated and understood easily. |
+| 9 | Accurate movement | Improve drawing accuracy by calibrating the motors and aligning the pen. |
+| 10 | Stable movement | Maintain stable robot movement during the drawing process. |
+| 11 | Reliable pen control | Use a servo to raise or lower the pen when required, if included. |
+| 12 | Low-cost solution | Use affordable and easily available components such as Arduino, motors, motor driver, chassis, pen holder, wires, and battery. |
+| 13 | Educational use | Provide a practical platform for learning robotics, electronics, programming, and automation. |
+| 14 | Multiple applications | Support applications such as education, art, handwriting practice, and pattern drawing. |
+| 15 | Safe operation | Use safe voltage, insulated wiring, and secure moving parts. |
+| 16 | Compact system | Build the robot using a simple chassis and compact components suitable for drawing on paper. |
+| 17 | Customizable drawings | Allow users to modify programmed movement commands and create new drawing patterns. |
+| 18 | Sensor support | Allow optional sensors to detect obstacles or reference positions. |
+| 19 | Easy maintenance | Use simple and easily replaceable components for maintenance and troubleshooting. |
+| 20 | Future expansion | Provide a base for future improvements such as wireless control, image conversion, and better calibration. |
+
+---
+
+## 3. Primary Client Needs
+
+Based on the survey and requirements, the primary needs identified are:
+
+- Automatic drawing and writing.
+- Reduced manual effort.
+- Easy-to-use operation.
+- Programmable drawing patterns.
+- Ability to draw geometric shapes.
+- Ability to write letters and numbers.
+- Stable and accurate movement.
+- Proper pen control.
+- Affordable and easily available components.
+- Safe and reliable operation.
+
+---
+
+## 4. Client Expectations
+
+The client/user expects the Scribble Bot to:
+
+1. Draw automatically according to programmed instructions.
+
+2. Move smoothly using motors.
+
+3. Control the pen properly during drawing.
+
+4. Produce reasonably accurate drawings.
+
+5. Draw predefined shapes and patterns.
+
+6. Support simple letters and numbers.
+
+7. Be easy to program using Arduino IDE or compatible programming software.
+
+8. Be simple to operate and maintain.
+
+9. Use safe electrical connections and a suitable power supply.
+
+10. Provide scope for future improvements and additional features.
+
+---
+
+## 5. Client Problems Identified
+
+The following problems were identified from the survey:
+
+- Manual drawing requires time and effort.
+- Repeated drawing of patterns can be tedious.
+- Maintaining uniform size and shape manually can be difficult.
+- Manual drawing may have variations in accuracy.
+- Stable pen movement is difficult to maintain manually.
+- Repeated handwriting and pattern drawing can require considerable effort.
+- A simple and affordable automated drawing solution is needed.
+
+---
+
+## 6. Proposed Solution
+
+The Scribble Bot addresses these client objectives by providing an automated drawing and writing system.
+
+The robot uses a microcontroller, motors, motor driver, pen holder, pen, chassis, and power supply to control its movement and drawing process. Programmed movement commands allow the robot to draw predefined shapes, patterns, letters, and numbers.
+
+The system can be further improved through motor calibration, pen alignment, optional sensors, wireless control, and image-to-drawing conversion.
+
+---
+
+## 7. Success Criteria
+
+The Scribble Bot will be considered successful if it can:
+
+- Automatically move according to programmed commands.
+- Draw predefined patterns and geometric shapes.
+- Write simple letters and numbers.
+- Maintain stable movement during drawing.
+- Maintain proper pen contact with the paper.
+- Provide acceptable drawing accuracy.
+- Operate safely.
+- Be programmed and modified easily.
+- Use affordable and easily available components.
+- Provide a suitable base for future improvements.
