@@ -1,6 +1,6 @@
 The Scribble Bot is a small automated drawing machine designed to convert digital or programmed instructions into physical sketches on paper. To develop the prototype, relevant information was gathered about its working principle, mechanical structure, electronic components, and control system.
 
-The main points considered are:
+**The main points considered are:**
 1. User Requirements: The bot should be affordable, compact, easy to operate, and capable of producing reasonably accurate drawings.
 2. Working Principle: The Scribble Bot uses motors to move a pen in the X and Y directions. By controlling these movements, the bot creates lines, shapes, and drawings on a sheet of paper.
 3. Mechanical Components: A rigid frame, guide rods/rails, belts or lead screws, pen holder, and moving platform are required for smooth and accurate movement.
