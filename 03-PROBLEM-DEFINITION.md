@@ -1,7 +1,7 @@
-NEED STATEMENT: A Scribble bot/ Doodling bot 
+## NEED STATEMENT: A Scribble bot/ Doodling bot
 
 
-3.1 QUESTION AND ANSWER 
+## 3.1 QUESTION AND ANSWER
 
 
 
@@ -28,9 +28,8 @@ NEED STATEMENT: A Scribble bot/ Doodling bot
 | **19. What are the safety constraints?** | Safe voltage, insulated wiring, and secure moving parts. | | | ✓ |
 | **20. What are the future improvements?** | Wireless control, image conversion, and better calibration. | ✓ | | |. 
 
+## 3.2 BASIC SURVEY AND REQUIREMENTS
 
-3.2 BASIC SURVEY AND REQUIREMENTS 
-# SURVEY AND REQUIREMENTS
 
 ## Basic Survey
 
@@ -85,10 +84,10 @@ NEED STATEMENT: A Scribble bot/ Doodling bot
 - Easy maintenance
 
 
-3.3 IDENTIFYING CLIENT'S OBJECTIVES 
+## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 
 
-# IDENTIFYING CLIENT OBJECTIVES
+
 
 ## 1. Client Identification
 
