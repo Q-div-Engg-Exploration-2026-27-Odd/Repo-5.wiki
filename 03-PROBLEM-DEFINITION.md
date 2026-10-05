@@ -205,3 +205,161 @@ The Scribble Bot will be considered successful if it can:
 - Be programmed and modified easily.
 - Use affordable and easily available components.
 - Provide a suitable base for future improvements.
+
+## 3.4 IDENTIFY CONSTRAINTS
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Laptop/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Laptop/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{border:.5pt solid windowtext;}
+.xl64
+	{font-size:10.0pt;
+	font-family:Aptos, sans-serif;
+	mso-font-charset:0;
+	border:.5pt solid windowtext;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+SL   NO | CONSTRAINTS
+-- | --
+1 | Maintaining accuracy, stable   movement, and pen contact
+2 | Safe   voltage, insulated wiring, and secure moving parts
+
+
+
+</body>
+
+</html>
+1. Problem Definition VERSION 1.2– Based on Constraints Table
+
+The problem is to design a scribble bot that can draw accurately while maintaining stable movement and continuous contact between the pen and the paper. The system must operate safely using suitable voltage, insulated wiring, and securely fixed moving parts to ensure reliable and safe operation.
+
+## 3.5 ESTABLISH FUNCTIONS
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Laptop/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Laptop/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{border:.5pt solid windowtext;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Column1 | Column2
+-- | --
+SL NO | FUNCTIONS
+1 | Arduino,   motors, motor driver, chassis, pen holder, and battery.
+2 | Arduino or a compatible   microcontroller.
+3 | Motors   control the robot's movement.
+4 | A pen attached to the robot   draws on paper.
+5 | Using   programmed movement commands.
+6 | Controls motor direction and   speed.
+7 | Provides   electrical power to the system.
+8 | A servo can raise or lower the   pen, if included.
+9 | Arduino   IDE or compatible programming software.
+10 | Optional sensors detect   obstacles or reference positions.
+11 | Chassis,   motors, controller, pen holder, wires, and battery.
+
+
+
+</body>
+
+</html>
+
+2. Problem Definition VERSION 1.3 – Based on Functions Table
+
+The problem is to design a scribble bot that can automatically move and draw patterns on paper. It should use a motor, driver, chassis, pen holder, battery, Arduino or microcontroller, sensors, and suitable programming to control its movement, direction, speed, and pen position accurately.
