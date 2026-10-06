@@ -30,6 +30,8 @@
 <img width="1763" height="863" alt="image" src="https://github.com/user-attachments/assets/2f984744-bc89-4647-94e3-a9de03b454e1" />
 
 4.3 MORPHOLOGICAL CHART
+<img width="1201" height="665" alt="Screenshot 2026-10-06 222645" src="https://github.com/user-attachments/assets/7bb88207-7181-44f4-930a-08837115a797" />
+
 
 
 
