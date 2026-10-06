@@ -117,3 +117,23 @@
     <td style="background-color:#dcebd4;">Programmable</td>
   </tr>
 </table>
+
+
+DESIGN 1:
+
+<img width="939" height="1233" alt="image" src="https://github.com/user-attachments/assets/36b4ce8e-22df-464b-8916-3b698b59366f" />
+
+
+DESIGN 2:
+
+<img width="1390" height="948" alt="image" src="https://github.com/user-attachments/assets/4e8fd4c5-c526-42fd-a421-a323efefdd8f" />
+ 
+
+DESIGN 3:
+
+<img width="1172" height="1595" alt="image" src="https://github.com/user-attachments/assets/033ff199-1435-44a3-ae07-ff0e6846b81c" />
+ 
+
+DESIGN 4:
+
+<img width="974" height="1344" alt="image" src="https://github.com/user-attachments/assets/ee4c5802-9dea-4318-9726-3979540e22fc" />
