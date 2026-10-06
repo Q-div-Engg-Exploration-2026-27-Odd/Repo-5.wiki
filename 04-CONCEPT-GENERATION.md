@@ -27,6 +27,7 @@
 
 
 **4.2 FUNCTION TREE**
+
 ## Functional Decomposition – Scribble Bot
 
 ```mermaid
@@ -155,7 +156,6 @@ flowchart TB
     style F1 fill:#ffffff,stroke:#555,stroke-width:1.5px,color:#000
     style F2 fill:#ffffff,stroke:#555,stroke-width:1.5px,color:#000
 ```
-
 
 
 
