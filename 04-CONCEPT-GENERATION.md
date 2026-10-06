@@ -28,137 +28,389 @@
 
 **4.2 FUNCTION TREE**
 
-## Functional Decomposition – Scribble Bot
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-```mermaid
-flowchart TB
+<title>Scribble Bot - Function Tree</title>
 
-    %% =====================================================
-    %% TOP LEVEL
-    %% =====================================================
+<style>
 
-    A["<b>✏️ Scribble Bot</b><br/><br/>Automated drawing and writing robot<br/>that draws programmed patterns, geometric<br/>shapes, letters, and numbers on paper."]
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    margin: 30px;
+    color: #222;
+}
 
-    B["<b>Main Function</b><br/><br/>Draw programmed patterns,<br/>shapes, letters and numbers<br/>on paper"]
+.title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
 
-    A --> B
+/* Main boxes */
+
+.box {
+    border: 2px solid #555;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.main {
+    width: 480px;
+    margin: auto;
+    background: #eadcf8;
+}
+
+.main h2 {
+    margin: 0 0 8px;
+}
+
+.main-function {
+    width: 350px;
+    margin: 20px auto;
+    background: #f3d6d6;
+}
+
+/* Four main functions */
+
+.main-functions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.function {
+    min-width: 200px;
+}
+
+.input {
+    background: #cfe8e8;
+}
+
+.motion {
+    background: #dcefd2;
+}
+
+.pen {
+    background: #f5e4a8;
+}
+
+.output {
+    background: #eadcf8;
+}
+
+/* Sub functions */
+
+.sub-functions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.sub-box {
+    background: #f1e5a8;
+    border: 2px solid #666;
+    border-radius: 10px;
+    padding: 14px;
+    min-height: 180px;
+    text-align: center;
+}
+
+.motion-sub {
+    background: #e8d4df;
+}
+
+.pen-sub {
+    background: #edf0c5;
+}
+
+.output-sub {
+    background: #ead9dc;
+}
+
+h3 {
+    margin-top: 0;
+}
+
+ul {
+    text-align: left;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+.arrow {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Make it fit on smaller screens */
+
+@media(max-width: 900px) {
+
+    .main-functions,
+    .sub-functions {
+        grid-template-columns: 1fr;
+    }
+
+    .main {
+        width: 90%;
+    }
+
+    .main-function {
+        width: 70%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="title">
+    Activity 2 - Function Tree
+</div>
+
+<!-- SCRIBBLE BOT -->
+
+<div class="box main">
+
+    <h2>Scribble Bot</h2>
+
+    <div class="description">
+        Automated drawing and writing robot that draws programmed
+        patterns, geometric shapes, letters and numbers on paper.
+    </div>
+
+</div>
+
+<div class="arrow">↓</div>
+
+<!-- MAIN FUNCTION -->
+
+<div class="box main-function">
+
+    <h2>Main Function</h2>
+
+    <div class="description">
+        Draw programmed patterns, shapes, letters and numbers
+        on paper.
+    </div>
+
+</div>
 
 
-    %% =====================================================
-    %% MAIN FOUR FUNCTIONS
-    %% =====================================================
+<!-- FOUR MAIN FUNCTIONS -->
 
-    B --> C
-    B --> D
-    B --> E
-    B --> F
+<div class="main-functions">
 
-    C["<b>📥 Input / Command<br/>Handling</b><br/><br/>Receive and interpret<br/>drawing instructions"]
+    <!-- INPUT -->
 
-    D["<b>⚙️ Motion Control</b><br/><br/>Move the robot to the<br/>correct position on paper"]
+    <div class="function">
 
-    E["<b>✏️ Pen Control</b><br/><br/>Keep the pen in contact<br/>with paper and lift it<br/>when required"]
+        <div class="box input">
 
-    F["<b>📝 Drawing Output</b><br/><br/>Produce accurate<br/>patterns and writing<br/>on paper"]
+            <h3>Input / Command<br>Handling</h3>
 
+            <div class="description">
+                Receive and interpret drawing instructions.
+            </div>
 
-    %% =====================================================
-    %% INPUT / COMMAND HANDLING
-    %% =====================================================
+        </div>
 
-    C --> C1
-    C --> C2
+        <div class="arrow">↓</div>
 
-    C1["<b>📥 Receive Input</b><br/><br/>• Predefined shapes<br/>• Letters / numbers<br/>• Custom patterns"]
+        <div class="sub-functions">
 
-    C2["<b>⚙️ Process<br/>Instructions</b><br/><br/>• Convert input to movement<br/>• Generate path coordinates"]
+            <div class="sub-box">
 
+                <h3>Receive Input</h3>
 
-    %% =====================================================
-    %% MOTION CONTROL
-    %% =====================================================
+                <ul>
+                    <li>Predefined shapes</li>
+                    <li>Letters / numbers</li>
+                    <li>Custom patterns</li>
+                </ul>
 
-    D --> D1
-    D --> D2
+            </div>
 
-    D1["<b>⚙️ Control Drive<br/>Motors</b><br/><br/>• Motor driver<br/>• Move in X direction<br/>• Move in Y direction<br/>• Rotate / turn"]
+            <div class="sub-box">
 
-    D2["<b>↻ Maintain<br/>Position & Speed</b><br/><br/>• Accurate movement<br/>• Smooth motion<br/>• Follow drawing path"]
+                <h3>Process Instructions</h3>
 
+                <ul>
+                    <li>Convert input to motor movements</li>
+                    <li>Generate path coordinates</li>
+                </ul>
 
-    %% =====================================================
-    %% PEN CONTROL
-    %% =====================================================
+            </div>
 
-    E --> E1
-    E --> E2
+        </div>
 
-    E1["<b>✏️ Lower Pen</b><br/><br/>• Use servo motor<br/>• Move pen downward<br/>• Follow pen-to-paper movement"]
-
-    E2["<b>⬆️ Raise Pen</b><br/><br/>• Lift pen from drawing surface<br/>• Prevent unwanted marks"]
+    </div>
 
 
-    %% =====================================================
-    %% DRAWING OUTPUT
-    %% =====================================================
+    <!-- MOTION -->
 
-    F --> F1
-    F --> F2
+    <div class="function">
 
-    F1["<b>⭐ Draw Shapes</b><br/><br/>• Geometric shapes<br/>• Circles<br/>• Patterns<br/>• Custom designs"]
+        <div class="box motion">
 
-    F2["<b>🔤 Write Characters</b><br/><br/>• Letters (A–Z)<br/>• Numbers (0–9)<br/>• Words / text"]
+            <h3>Motion Control</h3>
 
+            <div class="description">
+                Move the robot to the correct position on paper.
+            </div>
 
-    %% =====================================================
-    %% FORCE HORIZONTAL ARRANGEMENT
-    %% =====================================================
+        </div>
 
-    C ~~~ D
-    D ~~~ E
-    E ~~~ F
+        <div class="arrow">↓</div>
 
-    C1 ~~~ D1
-    D1 ~~~ E1
-    E1 ~~~ F1
+        <div class="sub-functions">
 
-    C2 ~~~ D2
-    D2 ~~~ E2
-    E2 ~~~ F2
+            <div class="sub-box motion-sub">
 
+                <h3>Control Drive Motors</h3>
 
-    %% =====================================================
-    %% COLORS
-    %% =====================================================
+                <ul>
+                    <li>Use motor driver</li>
+                    <li>Move in X direction</li>
+                    <li>Move in Y direction</li>
+                    <li>Rotate / turn</li>
+                </ul>
 
-    %% Scribble Bot
-    style A fill:#e7c6e7,stroke:#333,stroke-width:2px,color:#000
+            </div>
 
-    %% Main Function
-    style B fill:#f3b5c5,stroke:#333,stroke-width:2px,color:#000
+            <div class="sub-box motion-sub">
 
-    %% Four main functions
-    style C fill:#b9dcea,stroke:#333,stroke-width:2px,color:#000
-    style D fill:#b9e4c5,stroke:#333,stroke-width:2px,color:#000
-    style E fill:#f4dfa0,stroke:#333,stroke-width:2px,color:#000
-    style F fill:#d7c5e8,stroke:#333,stroke-width:2px,color:#000
+                <h3>Maintain Position & Speed</h3>
 
-    %% Bottom boxes
-    style C1 fill:#ffffff,stroke:#555,stroke-width:1.5px,color:#000
-    style C2 fill:#ffffff,stroke:#555,stroke-width:1.5px,color:#000
+                <ul>
+                    <li>Accurate movement</li>
+                    <li>Smooth motion</li>
+                    <li>Follow drawing path</li>
+                </ul>
 
-    style D1 fill:#ffffff,stroke:#555,stroke-width:1.5px,color:#000
-    style D2 fill:#ffffff,stroke:#555,stroke-width:1.5px,color:#000
+            </div>
 
-    style E1 fill:#ffffff,stroke:#555,stroke-width:1.5px,color:#000
-    style E2 fill:#ffffff,stroke:#555,stroke-width:1.5px,color:#000
+        </div>
 
-    style F1 fill:#ffffff,stroke:#555,stroke-width:1.5px,color:#000
-    style F2 fill:#ffffff,stroke:#555,stroke-width:1.5px,color:#000
-```
+    </div>
 
 
+    <!-- PEN CONTROL -->
 
+    <div class="function">
+
+        <div class="box pen">
+
+            <h3>Pen Control</h3>
+
+            <div class="description">
+                Keep the pen in contact with paper and lift it
+                when required.
+            </div>
+
+        </div>
+
+        <div class="arrow">↓</div>
+
+        <div class="sub-functions">
+
+            <div class="sub-box pen-sub">
+
+                <h3>Lower Pen</h3>
+
+                <ul>
+                    <li>Use servo motor (or mechanism)</li>
+                    <li>Follow pen to paper</li>
+                </ul>
+
+            </div>
+
+            <div class="sub-box pen-sub">
+
+                <h3>Raise Pen</h3>
+
+                <ul>
+                    <li>Lift pen when moving without drawing</li>
+                    <li>Prevent unwanted marks</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- DRAWING OUTPUT -->
+
+    <div class="function">
+
+        <div class="box output">
+
+            <h3>Drawing Output</h3>
+
+            <div class="description">
+                Produce accurate patterns and writing on paper.
+            </div>
+
+        </div>
+
+        <div class="arrow">↓</div>
+
+        <div class="sub-functions">
+
+            <div class="sub-box output-sub">
+
+                <h3>Draw Shapes</h3>
+
+                <ul>
+                    <li>Geometric shapes</li>
+                    <li>Patterns</li>
+                    <li>Custom designs</li>
+                </ul>
+
+            </div>
+
+            <div class="sub-box output-sub">
+
+                <h3>Write Characters</h3>
+
+                <ul>
+                    <li>Letters (A-Z)</li>
+                    <li>Numbers (0-9)</li>
+                    <li>Words / text</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
 **4.3 MORPHOLOGICAL CHART**
 
 <table>
