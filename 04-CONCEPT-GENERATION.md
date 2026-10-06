@@ -34,7 +34,8 @@
 
 
 
-<img width="1207" height="660" alt="Screenshot 2026-10-06 222900" src="https://github.com/user-attachments/assets/5d4fef29-2ff4-417c-b090-a8aa44c19b7d" />
+
+<img width="1205" height="676" alt="Screenshot 2026-10-06 223251" src="https://github.com/user-attachments/assets/065abfb4-24de-4370-b9f8-6c412c57257b" />
 
 
 
