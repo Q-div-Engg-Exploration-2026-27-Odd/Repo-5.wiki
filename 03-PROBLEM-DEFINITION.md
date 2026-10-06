@@ -206,7 +206,7 @@ The Scribble Bot will be considered successful if it can:
 - Use affordable and easily available components.
 - Provide a suitable base for future improvements.
 
-8. Problem Definition VERSION 1.1-BASED ON CLIENTS OBJECTIVES
+## 8. Problem Definition VERSION 1.1-BASED ON CLIENTS OBJECTIVES
 
 Problem Definition: Manual drawing and writing can require significant time and effort and may produce inconsistent results. Therefore, there is a need to design and develop a low-cost, compact, and easy-to-operate Scribble Bot that can automatically draw shapes, patterns, letters, and numbers with accurate and stable pen movement. The system should use programmable motors and a pen mechanism, be easy to program and maintain, and provide a safe platform for educational and creative applications.
 
