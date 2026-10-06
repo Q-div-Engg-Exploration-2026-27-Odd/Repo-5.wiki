@@ -27,7 +27,8 @@
 
 
 **4.2 FUNCTION TREE**
-<img width="1803" height="796" alt="image" src="https://github.com/user-attachments/assets/bdf04d6d-cc7f-4ed5-8580-d33419caed8a" />
+<img width="1763" height="863" alt="image" src="https://github.com/user-attachments/assets/2f984744-bc89-4647-94e3-a9de03b454e1" />
+
 
 <**4.3 MORPHOLOGICAL CHART**
 
