@@ -51,8 +51,7 @@ PUGH CHART
 
 ## 5.3 PRODUCT ARCHITECTURE 
 
-<img width="1522" height="997" alt="image" src="https://github.com/user-attachments/assets/8b1ce15b-706b-4539-b6f3-cbcc5c00921b" />
-
+<img width="1519" height="993" alt="image" src="https://github.com/user-attachments/assets/11786ac9-f8ca-4b4a-9d0b-7d40b187a580" />
 
 
 ## 5.4 FUNCTION CLUSTERING
