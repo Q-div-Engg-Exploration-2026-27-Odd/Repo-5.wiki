@@ -42,13 +42,17 @@ PUGH CHART
 
 5.2 SELECTED DESIGN 
    
+<img width="997" height="1394" alt="image" src="https://github.com/user-attachments/assets/e0a54b3f-b114-4154-beb3-92a782714c32" />
 
 
 
 
 
 
-## 5.3 PRODUCT ARCHITECTURE
+## 5.3 PRODUCT ARCHITECTURE 
+
+<img width="1522" height="997" alt="image" src="https://github.com/user-attachments/assets/8b1ce15b-706b-4539-b6f3-cbcc5c00921b" />
+
 
 
 ## 5.4 FUNCTION CLUSTERING
