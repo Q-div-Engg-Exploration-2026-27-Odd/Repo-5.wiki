@@ -282,7 +282,7 @@ SL   NO | CONSTRAINTS
 </body>
 
 </html>
-1. Problem Definition VERSION 1.2– Based on Constraints Table
+## Problem Definition VERSION 1.2– Based on Constraints Table
 
 The problem is to design a scribble bot that can draw accurately while maintaining stable movement and continuous contact between the pen and the paper. The system must operate safely using suitable voltage, insulated wiring, and securely fixed moving parts to ensure reliable and safe operation.
 
@@ -364,6 +364,6 @@ SL NO | FUNCTIONS
 
 </html>
 
-2. Problem Definition VERSION 1.3 – Based on Functions Table
+## Problem Definition VERSION 1.3 – Based on Functions Table
 
 The problem is to design a scribble bot that can automatically move and draw patterns on paper. It should use a motor, driver, chassis, pen holder, battery, Arduino or microcontroller, sensors, and suitable programming to control its movement, direction, speed, and pen position accurately.
