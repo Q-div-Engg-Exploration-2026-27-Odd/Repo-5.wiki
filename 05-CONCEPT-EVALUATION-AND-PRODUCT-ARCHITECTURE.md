@@ -50,46 +50,96 @@ PUGH CHART
 
 ## 5.3 PRODUCT ARCHITECTURE
 
-### Scribble Bot Product Architecture
-
-The Scribble Bot is divided into multiple physical modules that work together to automatically draw predefined shapes, patterns, letters and numbers.
-
-```text
-                         SCRIBBLE BOT
-                              │
-             ┌────────────────┴────────────────┐
-             │                                 │
-       INPUT & COMMAND                    POWER SUPPLY
-          MODULE                              MODULE
-             │                                 │
-             └──────────────┬──────────────────┘
-                            │
-                    MAIN CONTROL UNIT
-                       Arduino/ESP32
-                            │
-             ┌──────────────┼──────────────┐
-             │              │              │
-             ▼              ▼              ▼
-       X-AXIS MOTION    Y-AXIS MOTION   PEN CONTROL
-          MODULE           MODULE          MODULE
-             │              │              │
-          Motor +         Motor +       Servo /
-          Mechanism       Mechanism     Solenoid
-             │              │              │
-             └──────────────┼──────────────┘
-                            │
-                       PEN / MARKER
-                            │
-                            ▼
-                    DRAWING SURFACE
-                     PAPER / BOARD
-                            ▲
-                            │
-                    FEEDBACK SYSTEM
-                 Position / Limit Sensors
-
-
 
 ## 5.4 FUNCTION CLUSTERING
+<img width="1505" height="621" alt="image" src="https://github.com/user-attachments/assets/388959d0-068c-4581-abe0-04a4b088e9a2" />
 
-![Function Clustering](https://github.com/user-attachments/assets/01aa6cc7-753f-46eb-8076-7ac3295dd3dc)
+
+## INTERACTION BETWEEN SUBSYSTEMS 
+
+## 5.5 Interaction Between Subsystems
+
+### Subsystem List
+
+| Sl. No. | Subsystem | Main Components |
+|---|---|---|
+| 1 | Move Around (Locomotion) | Wheel/Motor Assembly, Chassis/Frame, Drive Control, Balance/Stability Mechanism |
+| 2 | Hold and Move Pen | Pen Holder/Clamp, Servo Motor, Linkage Arm, Pen Tip/Marker |
+| 3 | Control System | Microcontroller (Arduino/ESP32), Motor Driver, Servo Driver, Power Supply (Battery) |
+| 4 | Sense Position & Feedback | Position Sensor (Encoder/IR), Obstacle Sensor (Ultrasonic/IR), Limit Switch, Feedback to Microcontroller |
+| 5 | Drawing Surface & Output | Paper/Board, Marker/Pen, Pen Pressure Mechanism, Finished Scribble Output |
+
+
+## Interaction Details
+
+### Interaction Between Subsystem 1 and Subsystem 2
+
+| Type | Subsystem 1: Move Around (Locomotion) | Subsystem 2: Hold and Move Pen |
+|---|---|---|
+| Spatial | Wheels, motors and chassis support the pen mechanism | Pen holder and linkage mechanism mounted on the moving structure |
+| Data | Sends movement and direction information | Receives movement commands for pen positioning |
+| Material | Wheels, motors, chassis and mechanical connections | Pen holder, servo motor, linkage arm and pen |
+
+- The locomotion subsystem moves the Scribble Bot across the drawing surface.
+- The movement of the bot determines the path followed by the pen.
+- The pen mechanism moves along with the bot and maintains the required drawing position.
+
+### Interaction Between Subsystem 2 and Subsystem 3
+
+| Type | Subsystem 2: Hold and Move Pen | Subsystem 3: Control System |
+|---|---|---|
+| Spatial | Pen holder, servo motor and linkage mechanism mounted on the chassis | Microcontroller, motor drivers and power supply connected to the system |
+| Data | Receives pen movement commands | Sends commands for pen movement and position |
+| Material | Pen holder, servo motor, linkage arm and pen | Microcontroller, motor driver, servo driver and battery |
+ 
+- The control system generates commands for moving the pen.
+- The microcontroller controls the servo motor through the servo driver.
+- The servo motor moves the linkage mechanism to position the pen.
+
+### Interaction Between Subsystem 3 and Subsystem 4
+
+| Type | Subsystem 3: Control System | Subsystem 4: Sense Position & Feedback |
+|---|---|---|
+| Spatial | Microcontroller and drivers connected to the sensing system | Position, obstacle and limit sensors mounted on the robot |
+| Data | Receives sensor feedback and processes it for control | Sends position, obstacle and limit information |
+| Material | Microcontroller, motor drivers, servo driver and wiring | Position sensor, obstacle sensor, limit switch and signal connections |
+
+- The sensing subsystem detects the position and operating conditions of the Scribble Bot.
+- Sensors send feedback information to the microcontroller.
+- The control system uses this feedback to adjust movement and maintain safe operation.
+
+### Interaction Between Subsystem 4 and Subsystem 5
+
+| Type | Subsystem 4: Sense Position & Feedback | Subsystem 5: Drawing Surface & Output |
+|---|---|---|
+| Spatial | Sensors monitor the bot and drawing area | Paper/board provides the drawing surface |
+| Data | Provides position and movement feedback | Receives the controlled pen movement to create the drawing |
+| Material | Sensors, limit switches and connections | Paper/board, marker/pen and pen pressure mechanism |
+
+- The sensing subsystem helps determine the position and movement of the Scribble Bot.
+- Position feedback helps the robot maintain the required drawing path.
+- The drawing subsystem converts the controlled pen movement into the final scribbled output.
+
+### Interaction Between Subsystem 1 and Subsystem 3
+
+| Type | Subsystem 1: Move Around (Locomotion) | Subsystem 3: Control System |
+|---|---|---|
+| Spatial | Motors and wheels are mechanically connected to the chassis | Microcontroller and motor driver control the motors |
+| Data | Receives movement and speed commands | Sends movement and speed commands |
+| Material | Wheels, motors, chassis and drive mechanism | Microcontroller, motor driver, servo driver and wiring |
+
+- The control system generates the required movement commands.
+- The motor driver receives signals from the microcontroller and controls the motors.
+- The locomotion system converts these commands into physical movement of the Scribble Bot.
+
+### Interaction Between Subsystem 2 and Subsystem 5
+
+| Type | Subsystem 2: Hold and Move Pen | Subsystem 5: Drawing Surface & Output |
+|---|---|---|
+| Spatial | Pen mechanism is positioned above the drawing surface | Paper/board provides the surface for drawing |
+| Data | Controls pen position and movement | Receives pen movement to produce the drawing |
+| Material | Pen holder, servo motor, linkage arm and pen | Paper/board, marker/pen and pressure mechanism |
+
+- The pen-holding subsystem positions the pen over the drawing surface.
+- The pen mechanism controls the contact and movement of the pen.
+- The drawing surface receives the pen movement and produces the final scribble.
