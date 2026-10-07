@@ -8,9 +8,9 @@ PUGH CHART
 | Use of Standard Components | 4 | 0 | + | Datum | + |
 | Cost              | 3      | +        | -        | Datum    | +        |
 | Drawing Accuracy  | 9      | 0        | ++       | Datum    | +        |
-| **Score (+)**     |        | **27**   | **36**   | **0**    | **35**   |
+| **Score (+)**     |        | **13**   | **22**   | **0**    | **21**   |
 | **Score (-)**     |        | **0**    | **-8**   | **0**    | **0**    |
-| **Total**         |        | **27**   | **28**   | **0**    | **35**   |
+| **Total**         |        | **13**   | **14**   | **0**    | **21**   |
 
 5.1 JUSTIFICATION FOR SCORE GIVEN
 ## Design Selection – Score Justification
@@ -47,25 +47,50 @@ PUGH CHART
 
 
 
+## 5.3 PRODUCT ARCHITECTURE
+
+## 5.3 PRODUCT ARCHITECTURE
+
+### Scribble Bot Product Architecture
+
+The Scribble Bot is divided into multiple physical modules that work together to automatically draw predefined shapes, patterns, letters and numbers.
+
+```text
+                         SCRIBBLE BOT
+                              │
+             ┌────────────────┴────────────────┐
+             │                                 │
+       INPUT & COMMAND                    POWER SUPPLY
+          MODULE                              MODULE
+             │                                 │
+             └──────────────┬──────────────────┘
+                            │
+                    MAIN CONTROL UNIT
+                       Arduino/ESP32
+                            │
+             ┌──────────────┼──────────────┐
+             │              │              │
+             ▼              ▼              ▼
+       X-AXIS MOTION    Y-AXIS MOTION   PEN CONTROL
+          MODULE           MODULE          MODULE
+             │              │              │
+          Motor +         Motor +       Servo /
+          Mechanism       Mechanism     Solenoid
+             │              │              │
+             └──────────────┼──────────────┘
+                            │
+                       PEN / MARKER
+                            │
+                            ▼
+                    DRAWING SURFACE
+                     PAPER / BOARD
+                            ▲
+                            │
+                    FEEDBACK SYSTEM
+                 Position / Limit Sensors
 
 
-##  5.4 FUNCTION CLUSTERING
-   
-<img width="1505" height="621" alt="image" src="https://github.com/user-attachments/assets/b15a8ed7-bdd3-4724-a723-9e95c9cb56c3" />
 
+## 5.4 FUNCTION CLUSTERING
 
-
-
-## 5.5 INTERACTION BETWEEN SUBSYSTEMS 
-## 5.5 Interaction Between Subsystems
-
-### Subsystem List
-
-| Sl. No. | Subsystem | Main Components |
-|---|---|---|
-| 1 | Move Around (Locomotion) | Wheel/Motor Assembly, Chassis/Frame, Drive Control, Balance/Stability Mechanism |
-| 2 | Hold and Move Pen | Pen Holder/Clamp, Servo Motor, Linkage Arm, Pen Tip/Marker |
-| 3 | Control System | Microcontroller (Arduino/ESP32), Motor Driver, Servo Driver, Power Supply (Battery) |
-| 4 | Sense Position & Feedback | Position Sensor (Encoder/IR), Obstacle Sensor (Ultrasonic/IR), Limit Switch, Feedback to Microcontroller |
-| 5 | Drawing Surface & Output | Paper/Board, Marker/Pen, Pen Pressure Mechanism, Finished Scribble Output |
-  
+![Function Clustering](https://github.com/user-attachments/assets/01aa6cc7-753f-46eb-8076-7ac3295dd3dc)
