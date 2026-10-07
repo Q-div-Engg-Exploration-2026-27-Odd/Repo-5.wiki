@@ -91,6 +91,7 @@ The Scribble Bot is divided into multiple physical modules that work together to
 
 
 
+<img width="792" height="368" alt="WhatsApp Image 2026-10-07 at 9 07 33 AM" src="https://github.com/user-attachments/assets/b4c0089e-c290-45b4-a607-af634e511d81" />
 
 
 
