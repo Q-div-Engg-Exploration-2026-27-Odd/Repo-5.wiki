@@ -87,9 +87,10 @@ The Scribble Bot is divided into multiple physical modules that work together to
                     FEEDBACK SYSTEM
                  Position / Limit Sensors
 
+
 ##  5.4 FUNCTION CLUSTERING
-
-
-
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/01aa6cc7-753f-46eb-8076-7ac3295dd3dc"
+       alt="Function Clustering"
+       width="800">
+</p>
