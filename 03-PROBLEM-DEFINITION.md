@@ -282,6 +282,7 @@ SL   NO | CONSTRAINTS
 </body>
 
 </html>
+
 ## Problem Definition VERSION 1.2– Based on Constraints Table
 
 The problem is to design a scribble bot that can draw accurately while maintaining stable movement and continuous contact between the pen and the paper. The system must operate safely using suitable voltage, insulated wiring, and securely fixed moving parts to ensure reliable and safe operation.
