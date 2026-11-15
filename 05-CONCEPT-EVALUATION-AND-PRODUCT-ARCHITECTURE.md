@@ -1,48 +1,49 @@
-PUGH CHART
-## Design Objectives
+## 5. Design Objectives – Pugh Chart
 
 | Design Objectives | Weight | Design 1 | Design 2 | Design 3 | Design 4 |
-|-------------------|:------:|:--------:|:--------:|:--------:|:--------:|
-| Ease of Use       | 5      | ++       | -        | Datum    | +        |
-| Portability       | 6      | 0        | 0        | Datum    | 0        |
+|---|---:|:---:|:---:|:---:|:---:|
+| Ease of Use | 5 | + | - | Datum | + |
+| Portability | 6 | - | - | Datum | - |
 | Use of Standard Components | 4 | 0 | + | Datum | + |
-| Cost              | 3      | +        | -        | Datum    | +        |
-| Drawing Accuracy  | 9      | 0        | ++       | Datum    | +        |
-| **Score (+)**     |        | **13**   | **22**   | **0**    | **21**   |
-| **Score (-)**     |        | **0**    | **-8**   | **0**    | **0**    |
-| **Total**         |        | **13**   | **14**   | **0**    | **21**   |
+| Cost | 3 | + | - | Datum | + |
+| Drawing Accuracy | 9 | - | + | Datum | - |
+| **Score (+)** | | **8** | **13** | **0** | **12** |
+| **Score (-)** | | **-15** | **-14** | **0** | **-15** |
+| **Total** | | **-7** | **-1** | **0** | **-3** |
 
-5.1 JUSTIFICATION FOR SCORE GIVEN
-## Design Selection – Score Justification
 
-| Design No. | Objective | Score Allocated | Justification for the Score |
-|:----------:|-----------|:---------------:|-----------------------------|
-| **1** | Ease of Use | **+10** | More user-friendly and intuitive. |
-| **1** | Portability | **0** | Lighter and easier to transport. |
-| **1** | Use of Standard Components | **0** | Similar parts as datum. |
-| **1** | Cost | **+3** | Almost the same as that of the datum. |
-| **1** | Drawing Accuracy | **0** | Same as that of the datum. |
-| **2** | Ease of Use | **-5** | More complex and harder to operate. |
-| **2** | Portability | **0** | Same as the datum. |
-| **2** | Use of Standard Components | **+4** | Uses standard components for easy repair. |
-| **2** | Cost | **-3** | Higher cost due to added components. |
-| **2** | Drawing Accuracy | **+18** | More precise and accurate drawings can be obtained. |
-| **3** | Ease of Use | **0** | Datum. |
-| **3** | Portability | **0** | Datum. |
-| **3** | Use of Standard Components | **0** | Datum. |
-| **3** | Cost | **0** | Datum. |
-| **3** | Drawing Accuracy | **0** | Datum. |
-| **4** | Ease of Use | **+5** | Easier to use than the datum. |
-| **4** | Portability | **0** | Similar to the datum in portability. |
-| **4** | Use of Standard Components | **+4** | Components are better than those of the datum. |
-| **4** | Cost | **+3** | Cost-efficient and easy to use. |
-| **4** | Drawing Accuracy | **+9** | Produces manageable and accurate drawings. |
+## 5.2 Design Selection – Score Justification
+
+| Design | Objective | Score | Justification for the Score |
+|---|---|---:|---|
+| Design 1 | Ease of Use | +5 | Simple mechanical arrangement makes operation relatively easy. |
+| Design 1 | Portability | -6 | The wheeled structure and supporting components affect portability. |
+| Design 1 | Standard Components | 0 | Uses commonly available motors and mechanical components. |
+| Design 1 | Cost | +3 | Simple construction reduces overall manufacturing cost. |
+| Design 1 | Drawing Accuracy | -9 | Basic movement mechanism offers limited drawing precision. |
+| Design 2 | Ease of Use | -5 | Multiple motors, linear slides and rotary mechanisms increase complexity. |
+| Design 2 | Portability | -6 | Multiple mechanical assemblies make the structure bulky. |
+| Design 2 | Standard Components | +4 | Uses standard Arduino, stepper motors and servo motors. |
+| Design 2 | Cost | -3 | Multiple motors and mechanical assemblies increase cost. |
+| Design 2 | Drawing Accuracy | +9 | Linear slides and rotary positioning provide better movement control. |
+| Design 3 | Ease of Use | 0 | Datum design used as the reference for comparison. |
+| Design 3 | Portability | 0 | Datum design used as the reference for comparison. |
+| Design 3 | Standard Components | 0 | Datum design used as the reference for comparison. |
+| Design 3 | Cost | 0 | Datum design used as the reference for comparison. |
+| Design 3 | Drawing Accuracy | 0 | Datum design used as the reference for comparison. |
+| Design 4 | Ease of Use | +5 | Compact mechanism provides a relatively simple operating arrangement. |
+| Design 4 | Portability | -6 | The supporting frame and attached mechanical parts affect portability. |
+| Design 4 | Standard Components | +4 | Uses commonly available motors and electronic components. |
+| Design 4 | Cost | +3 | Relatively simple construction helps reduce fabrication cost. |
+| Design 4 | Drawing Accuracy | -9 | The mechanism has fewer controlled positioning features than Design 3. |
+
 
 
 
 5.2 SELECTED DESIGN 
    
-<img width="997" height="1394" alt="image" src="https://github.com/user-attachments/assets/e0a54b3f-b114-4154-beb3-92a782714c32" />
+<img width="1584" height="1151" alt="image" src="https://github.com/user-attachments/assets/b8cfa76e-65f8-4f8e-a538-3738296398b1" />
+
 
 
 
