@@ -11,16 +11,45 @@ The primary objective is to verify the proposed design, improve its functionalit
 
 ## 6.2 2D Sketches 
 
+<img width="424" height="352" alt="image" src="https://github.com/user-attachments/assets/2efbdd19-77b3-4c29-aa66-89b3bbb23369" />
+
+<img width="426" height="135" alt="image" src="https://github.com/user-attachments/assets/a2a3bd44-b9d2-4896-85da-b5a2489a8f38" />
+
+<img width="368" height="105" alt="image" src="https://github.com/user-attachments/assets/45ac2605-869e-4d9b-9acd-6c93f96ead2f" />
+
+<img width="378" height="99" alt="image" src="https://github.com/user-attachments/assets/36c1ac8a-9ef6-4105-a958-d9c1d241f6de" />
+
+<img width="494" height="398" alt="image" src="https://github.com/user-attachments/assets/a5a4b63d-f737-49fb-aee6-e07416ee37f4" />
+
+<img width="299" height="337" alt="image" src="https://github.com/user-attachments/assets/65ec08ce-0f36-4623-bb0c-8fe811758973" />
+
+<img width="840" height="1094" alt="image" src="https://github.com/user-attachments/assets/9cb26f8d-21de-4875-932a-4cb8c57bb2b0" />
+
 
 
 
 ## 6.3 3D IMPLEMENTATION 
 
+<img width="1199" height="590" alt="image" src="https://github.com/user-attachments/assets/bfe2b71a-89c2-435f-ad1c-9a1464981fce" />
+
+<img width="1187" height="664" alt="image" src="https://github.com/user-attachments/assets/eff21bb5-891d-4ef0-a172-03961b34e13d" />
+
+<img width="1045" height="676" alt="image" src="https://github.com/user-attachments/assets/0c639569-bb4b-4289-92b8-66e2a72b42ac" />
+
+<img width="1135" height="702" alt="image" src="https://github.com/user-attachments/assets/a684669f-4a46-451b-867d-8eef62828b6c" />
+
+<img width="1177" height="495" alt="image" src="https://github.com/user-attachments/assets/637733c6-3a40-4daf-b8ba-5a22c4f11d2f" />
+
+<img width="1298" height="653" alt="image" src="https://github.com/user-attachments/assets/c4d4c795-f501-4716-a03d-feae71170e12" />
+
+
+<img width="1114" height="597" alt="image" src="https://github.com/user-attachments/assets/2900a289-30e4-4319-be73-69e215548966" />
 
 
 ## 6.4 Circuit Diagram
 
-<img width="963" height="706" alt="image" src="https://github.com/user-attachments/assets/5cfa8025-c197-4d56-815b-bbfdd8fd32c0" />
+<img width="709" height="705" alt="image" src="https://github.com/user-attachments/assets/19023b3e-b9f4-4d9e-9a56-e44fb2aa6266" />
+
 
 ## Major Components
 
