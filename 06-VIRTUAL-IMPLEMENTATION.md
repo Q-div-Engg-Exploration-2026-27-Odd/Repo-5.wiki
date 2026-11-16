@@ -14,6 +14,9 @@ The primary objective is to verify the proposed design, improve its functionalit
 
 
 
+## 6.3 3D IMPLEMENTATION 
+
+
 
 ## 6.4 Circuit Diagram
 
@@ -34,9 +37,10 @@ The primary objective is to verify the proposed design, improve its functionalit
 | 9 | Smooth rods with linear bearings | As required | Guide the X and Y gantry for smooth, low-friction movement |
 | 10 | Aluminium extrusion frame with base board | 1 | Rigid structure that holds the motors, rods, belts and drawing surface |
 
-## 6.5 FLOWCHART 
+## 6.5 FLOW CHART 
 
-<img width="505" height="677" alt="image" src="https://github.com/user-attachments/assets/5689956e-17fb-49ed-9d2b-859b456bf6c1" />
+<img width="1054" height="1409" alt="image" src="https://github.com/user-attachments/assets/9854e4e7-70d2-42ab-941e-e976448039de" />
+
 
 
 ## 6.6 SUMMARY 
