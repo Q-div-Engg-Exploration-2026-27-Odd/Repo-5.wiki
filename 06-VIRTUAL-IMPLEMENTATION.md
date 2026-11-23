@@ -48,7 +48,8 @@ The primary objective is to verify the proposed design, improve its functionalit
 
 ## 6.4 Circuit Diagram
 
-<img width="709" height="705" alt="image" src="https://github.com/user-attachments/assets/19023b3e-b9f4-4d9e-9a56-e44fb2aa6266" />
+<img width="737" height="666" alt="image" src="https://github.com/user-attachments/assets/bad395de-a570-4fa8-b222-7398e06b895c" />
+
 
 
 ## Major Components
