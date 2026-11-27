@@ -187,9 +187,7 @@ To design and develop an affordable, user-friendly, and visually appealing Scrib
 
 </html>
 
-## Problem Definition VERSION 1.2– Based on Constraints Table
-
-To design and develop a scribble bot that securely grips different types of pens with adjustable height and tilt to generate shapes, patterns, objects and write alphabets on papers. The system must provide at least 20–30 minutes of continuous, low-noise operation powered by standard power inputs. It should also provide accurate and precise movements of stepper motors and servo motor for a good quality outcome.
 
 
-## 3.5 ESTABLISH FUNCTIONS
+
+
