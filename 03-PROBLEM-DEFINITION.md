@@ -182,11 +182,74 @@ To design and develop an affordable, user-friendly, and visually appealing Scrib
 </tr>
 </table>
 
+## Problem Definition VERSION 1.2
 
-</body>
+To design and develop a scribble bot that securely grips different types of pens with adjustable height and tilt to generate shapes, patterns, objects and write alphabets on papers. The system must provide at least 20–30 minutes of continuous, low-noise operation powered by standard power inputs. It should also provide accurate and precise movements of stepper motors and servo motor for a good quality outcome.
 
-</html>
+<table>
+<tr>
+<th>SL NO</th>
+<th>FUNCTIONS</th>
+</tr>
 
+<tr>
+<td>1</td>
+<td>ESP32, motors, motor driver, chassis, pen holder, and battery.</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>ESP32 or a compatible microcontroller.</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Motors control the robot's movement.</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>A pen attached to the robot draws on paper.</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Using programmed movement commands.</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>Controls motor direction and speed.</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Provides electrical power to the system.</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>A servo can raise or lower the pen, if included.</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>Arduino IDE or compatible programming software.</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>Chassis, motors, controller, pen holder, wires, and battery.</td>
+</tr>
+</table>
+
+
+## Problem Definition Version 1.3
+The proposed Scribble Bot uses an ESP32 microcontroller, three stepper motors, a motor driver, and a servo motor to control movement and pen positioning. It consists of an aluminium frame and wooden base to provide stability and support. The system uses programmed movement commands to draw predefined patterns and creative shapes on paper with minimal human effort. The main aim is to develop a reliable, and cost-effective drawing bot that is easy to operate.
+
+## Final Problem Definition.
+
+The Scribble Bot is designed and developed as an automated drawing bot that uses three stepper motors to control the movement of its X and Y axes and a servo motor to control the lifting and lowering of the pen. The X-Y mechanism enables the bot to move accurately in different directions and create various patterns, shapes, and designs on paper based on programmed instructions. It is designed to support different sizes of pens and perform drawing operations with minimal human intervention. The system aims to reduce manual effort, improve drawing precision, and provide a simple and efficient approach to automated drawing and writing.
 
 
 
