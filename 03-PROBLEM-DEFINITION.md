@@ -65,7 +65,30 @@
 - Easily available components should be used.
 - Future improvements can include wireless control and image-to-drawing conversion.
 
+## 2. Requirements
 
+### Hardware Requirements
+
+1. **ESP32 Microcontroller** – Controls the robot.
+2. **Three Stepper Motors** – Provide precise movement.
+3. **One Servo Motor** – Controls pen movement.
+4. **Aluminium Frame** – Provides structural support.
+5. **Wooden Base** – Supports the robot structure.
+6. **Motor Drivers** – Control the stepper motors.
+7. **Battery / Power Supply** – Provides electrical power.
+8. **Pen Holder** – Holds the sketch pens.
+
+### Software Requirements
+
+1. **Arduino IDE**
+2. **Embedded C/C++ Programming**
+
+### Design Requirements
+
+1. Compact and stable structure.
+2. Secure pen holding mechanism.
+3. Smooth and accurate motor movement.
+4. Adjustable pen height.
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 
 
