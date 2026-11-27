@@ -3,7 +3,7 @@
 
 ## 3.1 QUESTION AND ANSWER
 
-<h3>3.1 QUESTION AND ANSWER</h3>
+
 
 <table>
 <tr>
