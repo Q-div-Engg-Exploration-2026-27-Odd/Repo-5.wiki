@@ -128,75 +128,59 @@ The project is designed to understand their needs and provide a simple, affordab
 
 ##  Problem Definition VERSION 1.1
 
-Problem Definition: Manual drawing and writing can require significant time and effort and may produce inconsistent results. Therefore, there is a need to design and develop a low-cost, compact, and easy-to-operate Scribble Bot that can automatically draw shapes, patterns, letters, and numbers with accurate and stable pen movement. The system should use programmable motors and a pen mechanism, be easy to program and maintain, and provide a safe platform for educational and creative applications.
+To design and develop an affordable, user-friendly, and visually appealing Scribble Bot with a sturdy aluminium frame and wooden base. The bot aims to generate accurate, high-quality patterns, creative shapes, letters, and designs with minimal human effort. It should be compact, easy to operate, and cost-effective while providing smooth and reliable performance.
+
+
 
 ## 3.4 IDENTIFY CONSTRAINTS
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Laptop/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Laptop/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:"Aptos Narrow", sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl63
-	{border:.5pt solid windowtext;}
-.xl64
-	{font-size:10.0pt;
-	font-family:Aptos, sans-serif;
-	mso-font-charset:0;
-	border:.5pt solid windowtext;}
--->
-</style>
-</head>
-
-<body link="#467886" vlink="#96607D">
 
 
-SL   NO | CONSTRAINTS
--- | --
-1 | Maintaining accuracy, stable   movement, and pen contact
-2 | Safe   voltage, insulated wiring, and secure moving parts
+<table>
+<tr>
+<th>Requirement</th>
+<th>Specification</th>
+</tr>
 
+<tr>
+<td><b>Maximum Weight</b></td>
+<td>Should be of light weight</td>
+</tr>
+
+<tr>
+<td><b>Size</b></td>
+<td>Compact size</td>
+</tr>
+
+<tr>
+<td><b>Battery</b></td>
+<td>5V inbuilt battery</td>
+</tr>
+
+<tr>
+<td><b>Efficiency</b></td>
+<td>High efficiency</td>
+</tr>
+
+<tr>
+<td><b>Power Consumption</b></td>
+<td>Very low power consumption</td>
+</tr>
+
+<tr>
+<td><b>Spare Parts</b></td>
+<td>Spare parts should be replaceable</td>
+</tr>
+
+<tr>
+<td><b>Warranty & Durability</b></td>
+<td>Should have a long warranty and long durability</td>
+</tr>
+
+<tr>
+<td><b>Material</b></td>
+<td>Corrosion-resistant metal</td>
+</tr>
+</table>
 
 
 </body>
