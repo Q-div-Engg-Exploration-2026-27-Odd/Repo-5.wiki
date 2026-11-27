@@ -30,20 +30,31 @@ The primary objective is to verify the proposed design, improve its functionalit
 
 ## 6.3 3D IMPLEMENTATION 
 
-<img width="1199" height="590" alt="image" src="https://github.com/user-attachments/assets/bfe2b71a-89c2-435f-ad1c-9a1464981fce" />
+<img width="1356" height="693" alt="WhatsApp Image 2026-11-23 at 10 31 46 AM" src="https://github.com/user-attachments/assets/f7f04505-cd2c-4f1a-85d3-b14cab1403a2" />
 
-<img width="1187" height="664" alt="image" src="https://github.com/user-attachments/assets/eff21bb5-891d-4ef0-a172-03961b34e13d" />
+<img width="330" height="344" alt="WhatsApp Image 2026-11-23 at 10 31 46 AM (1)" src="https://github.com/user-attachments/assets/0532644a-7429-479b-9f7e-958f468a7c22" />
 
-<img width="1045" height="676" alt="image" src="https://github.com/user-attachments/assets/0c639569-bb4b-4289-92b8-66e2a72b42ac" />
+<img width="768" height="466" alt="WhatsApp Image 2026-11-23 at 10 31 47 AM" src="https://github.com/user-attachments/assets/f747fe36-bd39-451a-a745-851edfca786a" />
 
-<img width="1135" height="702" alt="image" src="https://github.com/user-attachments/assets/a684669f-4a46-451b-867d-8eef62828b6c" />
+<img width="859" height="475" alt="WhatsApp Image 2026-11-23 at 10 31 47 AM (1)" src="https://github.com/user-attachments/assets/ea27702a-9914-47af-bee9-b28bca3083c5" />
 
-<img width="1177" height="495" alt="image" src="https://github.com/user-attachments/assets/637733c6-3a40-4daf-b8ba-5a22c4f11d2f" />
+<img width="831" height="574" alt="WhatsApp Image 2026-11-23 at 10 31 48 AM" src="https://github.com/user-attachments/assets/66291e4a-be1a-446a-86fe-b98de5287878" />
 
-<img width="1298" height="653" alt="image" src="https://github.com/user-attachments/assets/c4d4c795-f501-4716-a03d-feae71170e12" />
+<img width="1108" height="608" alt="WhatsApp Image 2026-11-23 at 10 31 48 AM (1)" src="https://github.com/user-attachments/assets/f5c338c4-1e42-43f3-bae9-5bb818eec992" />
 
+<img width="404" height="351" alt="WhatsApp Image 2026-11-23 at 10 31 49 AM" src="https://github.com/user-attachments/assets/42c35ce1-0d73-4cb2-94c8-a8b4a3cf680b" />
 
-<img width="1114" height="597" alt="image" src="https://github.com/user-attachments/assets/2900a289-30e4-4319-be73-69e215548966" />
+<img width="408" height="357" alt="WhatsApp Image 2026-11-23 at 10 31 49 AM (1)" src="https://github.com/user-attachments/assets/db0fec49-aa6b-4e5e-93a8-b4bbb27f68a5" />
+
+<img width="453" height="561" alt="WhatsApp Image 2026-11-23 at 10 31 50 AM" src="https://github.com/user-attachments/assets/b791404a-0cbf-495c-940b-35783febbc44" />
+
+<img width="817" height="459" alt="WhatsApp Image 2026-11-23 at 10 31 50 AM (1)" src="https://github.com/user-attachments/assets/e041501a-f208-429f-b782-a2df73b83413" />
+
+<img width="1002" height="548" alt="WhatsApp Image 2026-11-23 at 10 31 50 AM (2)" src="https://github.com/user-attachments/assets/39f3312d-0e7a-4ccc-927c-a440dafcd8e2" />
+
+<img width="432" height="438" alt="WhatsApp Image 2026-11-23 at 10 31 51 AM" src="https://github.com/user-attachments/assets/63c71184-16a3-43ab-9be9-16c380acfcb3" />
+
+<img width="1361" height="731" alt="Screenshot 2026-11-27 232523" src="https://github.com/user-attachments/assets/6711ff11-6357-4ce8-aaec-db55eefd1c65" />
 
 
 ## 6.4 Circuit Diagram
