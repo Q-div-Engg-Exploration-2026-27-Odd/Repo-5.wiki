@@ -142,42 +142,32 @@ To design and develop an affordable, user-friendly, and visually appealing Scrib
 </tr>
 
 <tr>
-<td><b>Maximum Weight</b></td>
+<td>Maximum Weight</td>
 <td>Should be of light weight</td>
 </tr>
 
 <tr>
-<td><b>Size</b></td>
-<td>Compact size</td>
-</tr>
-
-<tr>
-<td><b>Battery</b></td>
-<td>5V inbuilt battery</td>
-</tr>
-
-<tr>
-<td><b>Efficiency</b></td>
+<td>Efficiency</td>
 <td>High efficiency</td>
 </tr>
 
 <tr>
-<td><b>Power Consumption</b></td>
+<td>Power Consumption</td>
 <td>Very low power consumption</td>
 </tr>
 
 <tr>
-<td><b>Spare Parts</b></td>
+<td>Spare Parts</td>
 <td>Spare parts should be replaceable</td>
 </tr>
 
 <tr>
-<td><b>Warranty & Durability</b></td>
+<td>Warranty & Durability</td>
 <td>Should have a long warranty and long durability</td>
 </tr>
 
 <tr>
-<td><b>Material</b></td>
+<td>Material</td>
 <td>Corrosion-resistant metal</td>
 </tr>
 </table>
