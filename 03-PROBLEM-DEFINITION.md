@@ -121,11 +121,7 @@ The project is designed to understand their needs and provide a simple, affordab
 | 13 | Educational use | Provide a practical platform for learning robotics, electronics, programming, and automation. |
 | 14 | Multiple applications | Support applications such as education, art, handwriting practice, and pattern drawing. |
 | 15 | Safe operation | Use safe voltage, insulated wiring, and secure moving parts. |
-| 16 | Compact system | Build the robot using a simple chassis and compact components suitable for drawing on paper. |
-| 17 | Customizable drawings | Allow users to modify programmed movement commands and create new drawing patterns. |
-| 18 | Sensor support | Allow optional sensors to detect obstacles or reference positions. |
-| 19 | Easy maintenance | Use simple and easily replaceable components for maintenance and troubleshooting. |
-| 20 | Future expansion | Provide a base for future improvements such as wireless control, image conversion, and better calibration. |
+| 16 | Customizable drawings | Allow users to modify programmed movement commands and create new drawing patterns. |
 
 ---
 
