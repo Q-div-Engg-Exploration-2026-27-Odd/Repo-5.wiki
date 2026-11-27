@@ -48,8 +48,9 @@
 <tr><td>16</td><td>What is the final outcome of the project?</td><td>The project demonstrates automated two-dimensional drawing using an ESP32-controlled XY movement system.</td><td>✓</td><td></td><td></td></tr>
 
 </table>
-## 3.2 BASIC SURVEY AND REQUIREMENTS
 
+
+## 3.2 BASIC SURVEY AND REQUIREMENTS
 
 ## Basic Survey
 
@@ -63,45 +64,6 @@
 - Stable motor movement is required for accurate drawing.
 - Easily available components should be used.
 - Future improvements can include wireless control and image-to-drawing conversion.
-
-## Requirements
-
-### Hardware
-- Arduino / Microcontroller
-- Motors
-- Motor Driver
-- Servo Motor
-- Chassis
-- Wheels
-- Pen Holder
-- Pen
-- Battery / Power Supply
-- Connecting Wires
-
-### Software
-- Arduino IDE
-- Arduino / Embedded C programming
-- Motor control program
-- Servo control program
-- Predefined drawing patterns
-
-### Functional Requirements
-- Automatic movement
-- Motor control
-- Pen control
-- Drawing of predefined patterns
-- Drawing of geometric shapes
-- Writing of simple letters and numbers
-- Programmable drawing paths
-
-### Non-Functional Requirements
-- Low cost
-- Easy to use
-- Compact design
-- Safe operation
-- Reliable movement
-- Good drawing accuracy
-- Easy maintenance
 
 
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
