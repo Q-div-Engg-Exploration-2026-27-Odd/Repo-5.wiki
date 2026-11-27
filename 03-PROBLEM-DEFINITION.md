@@ -388,3 +388,8 @@ SL NO | FUNCTIONS
 ## Problem Definition VERSION 1.3 – Based on Functions Table
 
 The problem is to design a scribble bot that can automatically move and draw patterns on paper. It should use a motor, driver, chassis, pen holder, battery, Arduino or microcontroller, sensors, and suitable programming to control its movement, direction, speed, and pen position accurately.
+
+
+## FINAL PROBLEM DEFINITION. 
+
+Design and develop a battery-operated scribble bot that securely grips different types of pens with adjustable height and tilt to generate shapes, patterns, objects and write alphabets on papers. The system must provide at least 20–30 minutes of continuous, low-noise operation powered by standard low-voltage cells, featuring accurate and precise movements of belts. The entire solution must be realized within a strict bill-of-materials budget of ₹3,500–4,000 and weigh between 1 and 1.5 kg.
