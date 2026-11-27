@@ -68,8 +68,8 @@ The primary objective is to verify the proposed design, improve its functionalit
 | Sl. No | Component | Quantity | Description |
 |---:|---|:---:|---|
 | 1 | ESP32 DOIT DevKit V1 | 1 | Main controller. Generates step/direction signals for both axes and the PWM signal for the pen servo |
-| 2 | NEMA 17 bipolar stepper motor | 2 | Drives the X-axis and Y-axis. 1.8° step angle, 40–45 N·cm holding torque |
-| 3 | Stepper motor driver (EasyDriver A3967 / A4988) | 2 | Converts ESP32 control signals into coil currents for each stepper motor |
+| 2 | NEMA 17 bipolar stepper motor | 3 | Drives the X-axis and Y-axis. 1.8° step angle, 40–45 N·cm holding torque |
+| 3 | Stepper motor driver (EasyDriver A3967 / A4988) | 3 | Converts ESP32 control signals into coil currents for each stepper motor |
 | 4 | MG90S servo motor | 1 | Lifts and lowers the pen (pen up / pen down) |
 | 5 | 12 V DC power supply | 1 | Powers the stepper motors and drivers |
 | 6 | L7805 voltage regulator with capacitor | 1 | Provides a regulated 5 V supply for the logic and servo, with filtering |
