@@ -2,33 +2,159 @@
 
 
 ## 3.1 QUESTION AND ANSWER
+<h3>3.1 QUESTION AND ANSWER</h3>
 
-| No. | Questions | Answers | Objective | Function | Constraint |
-|---:|---|---|:---:|:---:|:---:|
-| 1 | What is Scribble Bot? | A robot that draws and writes automatically. |  | ✓ |  |
-| 2 | What is its main objective? | To automate drawing and reduce manual effort. |  | ✓ |  |
-| 3 | What are its main components? | Arduino, motors, motor driver, chassis, pen holder, and battery. |  | ✓ |  |
-| 4 | Which controller is used? | Arduino or a compatible microcontroller. |  | ✓ |  |
-| 5 | How does Scribble Bot move? | Motors control the robot's movement. |  | ✓ |  |
-| 6 | How does it draw? | A pen attached to the robot draws on paper. |  | ✓ |  |
-| 7 | How are drawing patterns programmed? | Using programmed movement commands. |  | ✓ |  |
-| 8 | What is the role of the motor driver? | Controls motor direction and speed. |  | ✓ |  |
-| 9 | What is the role of the power supply? | Provides electrical power to the system. |  | ✓ |  |
-| 10 | How is the pen controlled? | A servo can raise or lower the pen, if included. |  | ✓ |  |
-| 11 | Can it draw geometric shapes? | Yes, it can draw programmed shapes. | ✓ |  |  |
-| 12 | Can it write letters and numbers? | Yes, with suitable programmed paths. | ✓ |  |  |
-| 13 | What software is required? | Arduino IDE or compatible programming software. |  | ✓ |  |
-| 14 | What is the role of sensors? | Optional sensors detect obstacles or reference positions. |  | ✓ |  |
-| 15 | How is drawing accuracy improved? | By calibrating motors and aligning the pen. | ✓ |  |  |
-| 16 | What materials are needed? | Chassis, motors, controller, pen holder, wires, and battery. |  | ✓ |  |
-| 17 | What are its applications? | Education, art, handwriting practice, and pattern drawing. | ✓ |  |  |
-| 18 | What are the major challenges? | Maintaining accuracy. |  |  | ✓ |
-| 19 | What are the safety constraints? | Safe voltage, insulated wiring, and secure moving parts. |  |  | ✓ |
-| 20 | What are the future improvements? | Wireless control, image conversion, and better calibration. | ✓ |  |  |
+<table>
+<tr>
+<th>No.</th>
+<th>Questions</th>
+<th>Answers</th>
+<th>Objective</th>
+<th>Function</th>
+<th>Constraint</th>
+</tr>
 
+<tr>
+<td>1</td>
+<td>What is an XY Plotter?</td>
+<td>An XY Plotter is an automated machine that draws images, letters, and patterns on paper using X-axis and Y-axis movements.</td>
+<td></td><td>✓</td><td></td>
+</tr>
 
+<tr>
+<td>2</td>
+<td>What is the main objective of this project?</td>
+<td>To automate the drawing process using a computer-controlled pen movement mechanism.</td>
+<td>✓</td><td></td><td></td>
+</tr>
 
+<tr>
+<td>3</td>
+<td>Which controller is used in this model?</td>
+<td>ESP32 DOIT DevKit V1 is used as the main controller.</td>
+<td></td><td>✓</td><td></td>
+</tr>
 
+<tr>
+<td>4</td>
+<td>Which motors are used for axis movement?</td>
+<td>Two NEMA 17 stepper motors are used for X-axis and Y-axis movement.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>What is the function of the X-axis?</td>
+<td>The X-axis moves the pen carriage horizontally across the drawing area.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>What is the function of the Y-axis?</td>
+<td>The Y-axis controls the vertical movement of the drawing mechanism.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Which motor driver is used in the project?</td>
+<td>EasyDriver A3967 motor drivers are used to control the NEMA 17 stepper motors.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>Why are stepper motors used?</td>
+<td>Stepper motors provide controlled and precise movement required for accurate drawing.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>How is the pen controlled?</td>
+<td>An SG90 servo motor is used to raise and lower the pen.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>What is the purpose of the 12V DC power supply?</td>
+<td>It provides electrical power to the motor-driving system.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>11</td>
+<td>How does the XY Plotter draw an image?</td>
+<td>The ESP32 controls both stepper motors according to programmed movement commands to reproduce the image on paper.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>12</td>
+<td>What is the purpose of the belt mechanism?</td>
+<td>It transfers motor rotation into linear movement along the respective axes.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>13</td>
+<td>Why is an aluminium frame used?</td>
+<td>It provides structural support and maintains the alignment of the moving parts.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>14</td>
+<td>What is the function of the pen holder?</td>
+<td>It holds the pen in position and allows it to draw on the paper during operation.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>15</td>
+<td>Can the machine draw different designs?</td>
+<td>Yes, it can draw letters, geometric shapes, images, and different patterns using programmed instructions.</td>
+<td>✓</td><td></td><td></td>
+</tr>
+
+<tr>
+<td>16</td>
+<td>What happens when the pen is lifted?</td>
+<td>The pen moves without touching the paper, allowing the machine to shift to another drawing position.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>17</td>
+<td>What controls the speed and direction of the motors?</td>
+<td>The ESP32 sends control signals to the EasyDriver A3967 modules to control motor movement.</td>
+<td></td><td>✓</td><td></td>
+</tr>
+
+<tr>
+<td>18</td>
+<td>What are the major limitations of this model?</td>
+<td>Drawing accuracy can be affected by belt tension, motor calibration, frame alignment, and pen positioning.</td>
+<td></td><td></td><td>✓</td>
+</tr>
+
+<tr>
+<td>19</td>
+<td>What type of output does the project produce?</td>
+<td>It produces drawings, text, images, and patterns on a sheet of paper.</td>
+<td>✓</td><td></td><td></td>
+</tr>
+
+<tr>
+<td>20</td>
+<td>What is the final outcome of the project?</td>
+<td>The project demonstrates automated two-dimensional drawing using an ESP32-controlled XY movement system.</td>
+<td>✓</td><td></td><td></td>
+</tr>
+
+</table>
 
 ## 3.2 BASIC SURVEY AND REQUIREMENTS
 
