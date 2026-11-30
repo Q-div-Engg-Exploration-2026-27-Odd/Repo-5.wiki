@@ -1,45 +1,74 @@
+
+# Motor Sizing and Power Supply Design – Scribble Bot
+
+This document is prepared for the actual reference mechanism of the Scribble Bot, consisting of three NEMA 17 stepper motors, one MG90S servo motor, an ESP32 controller and a GT2 belt-and-pulley drive system.
+
+## Motor Arrangement
+
+- **NEMA 17 – Motor 1:** Drives the left side of the Y-axis gantry.
+- **NEMA 17 – Motor 2:** Drives the right side of the Y-axis gantry.
+- **NEMA 17 – Motor 3:** Moves the pen carriage along the X-axis.
+- **MG90S Servo Motor:** Raises and lowers the drawing pen.
+
+The two Y-axis motors must operate synchronously to prevent the gantry from becoming misaligned.
+
+---
+
 ## 1. Motor Selection and Arrangement
 
-The motor selection is based on the movement requirements, approximate mechanical load, positioning accuracy, drawing speed, and pen-lifting mechanism.
+The motor selection is based on the movement requirements, approximate mechanical load, positioning accuracy, drawing speed and pen-lifting mechanism.
 
-The motor arrangement for the actual model consists of three motors:
+The machine is stationary on a wooden base. Therefore, wheel motors and mobile robot drive motors are not required.
 
-1. **NEMA 17 Stepper Motor (X-axis):** One NEMA 17 stepper motor is used for X-axis movement.
-2. **NEMA 17 Stepper Motor (Y-axis):** One NEMA 17 stepper motor is used for Y-axis movement.
-3. **MG90S Servo Motor:** One MG90S servo motor is used for pen lifting and lowering.
+| Motor | Model | Quantity | Function |
+|---|---|---:|---|
+| Y-axis left | NEMA 17 | 1 | Drives left side of gantry |
+| Y-axis right | NEMA 17 | 1 | Drives right side of gantry |
+| X-axis | NEMA 17 | 1 | Moves pen carriage horizontally |
+| Pen lifting | MG90S | 1 | Raises and lowers pen |
 
-The machine is stationary on its wooden base. Therefore, wheel motors and mobile robot drive motors are not required.
+---
 
 ## 2. Working Principle of the Motor System
 
-The machine uses two independent stepper motors to control the position of the pen.
+The machine uses three independent stepper motors and one servo motor.
 
-- **X-axis movement:** The first stepper motor moves the pen carriage horizontally along the moving gantry.
-- **Y-axis movement:** The second stepper motor moves the complete gantry vertically across the drawing area.
-- **Pen-lifting mechanism:** The servo motor raises and lowers the pen according to the drawing commands.
+### Y-axis movement
+Two NEMA 17 stepper motors drive the left and right sides of the horizontal gantry. Both motors rotate in synchronization to move the gantry along the Y-axis.
 
-The stepper motors use **GT2 timing belts and pulleys** to convert rotational motion into linear motion. The servo motor uses a small mechanical linkage to control the vertical movement of the pen.
+### X-axis movement
+The third NEMA 17 stepper motor drives the pen carriage horizontally along the moving gantry.
+
+### Pen-lifting mechanism
+The MG90S servo operates a mechanical linkage that raises and lowers the drawing pen.
+
+The stepper motors use GT2 timing belts and pulleys to convert rotational movement into linear movement. The servo uses a small mechanical linkage for vertical pen movement.
+
+---
 
 ## 3. Motor Selection Summary
 
-| Parameter | X-axis | Y-axis | Pen Lifting |
+| Parameter | X-axis | Y-axis (Each Motor) | Pen Lifting |
 |---|---|---|---|
 | Motor type | Stepper | Stepper | Servo |
 | Model | NEMA 17 | NEMA 17 | MG90S |
-| Quantity | 1 | 1 | 1 |
-| Holding torque | 40–45 N·cm | 40–45 N·cm | 2–2.2 kg·cm |
-| Step angle | 1.8° | 1.8° | Approx. 180° travel |
+| Quantity | 1 | 2 | 1 |
+| Proposed holding torque | 40–45 N·cm | 40–45 N·cm | — |
+| Step angle | 1.8° | 1.8° | Positional servo |
 | Shaft diameter | 5 mm | 5 mm | As per servo horn |
-| Operating voltage | 12 V system | 12 V system | 4.8–6 V |
+| Supply system | 12 V driver input | 12 V driver input | 4.8–6 V |
+| Drive mechanism | GT2 belt | GT2 belt | Mechanical linkage |
 
-These are proposed component specifications. The exact values must be checked against the datasheets of the motors purchased.
+> **Note:** The 40–45 N·cm holding torque is a proposed motor selection target, not a verified specification of a purchased motor. The final motor must also provide sufficient torque at the required operating speed.
+
+---
 
 ## 4. Design Assumptions Used for Motor Sizing
 
-Since the actual weight of the moving gantry has not yet been measured, the following assumed values are used for preliminary calculations.
+The following assumed values are used for preliminary calculations.
 
 | Parameter | Assumed Value |
-|---|---|
+|---|---:|
 | Moving gantry and pen carriage mass | 1 kg |
 | Drawing speed | 25 mm/s |
 | Pen-up positioning speed | 50 mm/s |
@@ -47,101 +76,137 @@ Since the actual weight of the moving gantry has not yet been measured, the foll
 | GT2 belt pitch | 2 mm |
 | Pulley tooth count | 20 teeth |
 | Stepper motor step angle | 1.8° |
-| Safety factor for drive sizing | 3 |
-| Estimated total belt resistance | 5 N |
+| Safety factor | 3 |
+| Estimated total belt resistance per axis | 5 N |
+| Number of Y-axis motors | 2 |
+| Number of X-axis motors | 1 |
 
-The 5 N belt resistance is a conservative preliminary design allowance, not a measured friction force. It is used to estimate the motor torque requirement until the actual mechanism can be tested.
+### Important assumptions
+
+1. The 1 kg mass is treated as the moving gantry and pen carriage mass for the Y-axis.
+2. The 5 N belt resistance is an estimated total resistance for each axis, not a measured value.
+3. The two Y-axis motors are assumed to share the total Y-axis driving force equally.
+4. The X-axis has one motor and is sized using the full 5 N resistance allowance.
+5. The machine's Y-axis is horizontal across the drawing plane, not a vertical lifting axis against gravity.
+
+### Acceleration Force for the Y-axis
+
+Formula:
+
+$$
+F_a = m \times a
+$$
+
+Substituting:
+
+$$
+F_a = 1 \times 0.1
+$$
+
+$$
+\boxed{F_a = 0.1\ N}
+$$
+
+### Total Estimated Y-axis Force
+
+$$
+F_Y = F_r + F_a
+$$
+
+$$
+F_Y = 5 + 0.1
+$$
+
+$$
+\boxed{F_Y = 5.1\ N}
+$$
+
+This is the estimated total force required from both Y-axis motors together.
+
+---
 
 ## 5. X-axis Motor Sizing Calculations
 
-**Selected motor:** NEMA 17 Stepper Motor
+**Selected motor:** NEMA 17 Stepper Motor (1 motor)
 
-The X-axis motor moves the pen carriage horizontally along the gantry.
+The X-axis motor moves the pen carriage horizontally along the moving gantry.
 
 ### A. Calculation of Pulley Travel per Revolution
 
-**Given:**
+Given:
 
-- Number of pulley teeth (N) = 20
-- GT2 belt pitch (P) = 2 mm
+- Number of pulley teeth, $N = 20$
+- GT2 belt pitch, $P = 2\ mm$
 
-**Formula:**
+Formula:
 
 $$
 D = N \times P
 $$
 
-**Substituting:**
+Substituting:
 
 $$
 D = 20 \times 2
 $$
 
-**Therefore:**
-
 $$
-\boxed{D = 40 \text{ mm/revolution}}
+\boxed{D = 40\ mm/revolution}
 $$
 
-Therefore, one complete revolution of the motor moves the belt by **40 mm**.
+Therefore, one complete revolution of the motor moves the belt by 40 mm.
 
 ### B. Calculation of Pulley Pitch Radius
 
-**Formula:**
+Formula:
 
 $$
 r = \frac{D}{2\pi}
 $$
 
-**Substituting:**
+Substituting:
 
 $$
 r = \frac{40}{2\pi}
 $$
 
-**Therefore:**
-
 $$
-\boxed{r = 6.37 \text{ mm}}
+r = 6.366\ mm
 $$
 
-**Converting into metres:**
+Converting into metres:
 
 $$
-r = 0.00637 \text{ m}
+\boxed{r = 0.006366\ m}
 $$
 
 ### C. Calculation of Motor Speed
 
-The proposed drawing speed is **25 mm/s**.
+The proposed drawing speed is 25 mm/s.
 
-**Formula:**
+Formula:
 
 $$
 RPM = \frac{V \times 60}{D}
 $$
 
-**Substituting:**
+Substituting:
 
 $$
 RPM = \frac{25 \times 60}{40}
 $$
 
-**Therefore:**
-
 $$
 \boxed{RPM = 37.5}
 $$
 
-Therefore, the motor must rotate at approximately **37.5 RPM** to achieve the proposed drawing speed.
+Therefore, the X-axis motor must rotate at approximately 37.5 RPM to achieve the proposed drawing speed.
 
-**At the pen-up positioning speed of 50 mm/s:**
+At the pen-up positioning speed of 50 mm/s:
 
 $$
 RPM = \frac{50 \times 60}{40}
 $$
-
-**Therefore:**
 
 $$
 \boxed{RPM = 75}
@@ -149,172 +214,224 @@ $$
 
 ### D. Calculation of Required Driving Torque
 
-The required belt-driving torque is calculated using:
+The required belt-driving force is assumed to be 5 N.
 
-**Formula:**
+For a conservative preliminary calculation, an acceleration force of 0.1 N is also included.
+
+$$
+F = F_r + F_a
+$$
+
+$$
+F = 5 + 0.1 = 5.1\ N
+$$
+
+The required torque is:
 
 $$
 T = F \times r
 $$
 
-**Assumed total belt resistance:**
+Substituting:
 
 $$
-F = 5 \text{ N}
+T = 5.1 \times 0.006366
 $$
 
-**Pulley radius:**
-
 $$
-r = 0.00637 \text{ m}
+T = 0.03247\ N\cdot m
 $$
 
-**Substituting:**
+Applying a safety factor of 3:
 
 $$
-T = 5 \times 0.00637
+T_d = 0.03247 \times 3
 $$
 
-**Therefore:**
-
 $$
-T = 0.03185 \text{ N}\cdot\text{m}
+T_d = 0.09741\ N\cdot m
 $$
 
-**Applying a safety factor of 3:**
+Converting into N·cm:
 
 $$
-T_d = 0.03185 \times 3
+T_d = 0.09741 \times 100
 $$
 
-**Final required driving torque:**
-
 $$
-\boxed{T_d = 0.09555 \text{ N}\cdot\text{m}}
+\boxed{T_d = 9.74\ N\cdot cm}
 $$
 
-**Converting into N·cm:**
-
-$$
-T_d = 0.09555 \times 100
-$$
-
-**Therefore:**
-
-$$
-\boxed{T_d = 9.56 \text{ N}\cdot\text{cm}}
-$$
-
-Thus, the estimated design torque requirement for the X-axis is **9.56 N·cm**.
-
-A NEMA 17 motor with a holding torque of **40–45 N·cm** is selected as the preliminary motor choice.
+Thus, the estimated design torque requirement for the X-axis motor is 9.74 N·cm.
 
 ---
 
 ## 6. Y-axis Motor Sizing Calculations
 
-**Selected motor:** NEMA 17 Stepper Motor
+**Selected motors:** Two NEMA 17 Stepper Motors
 
-The Y-axis motor moves the complete horizontal gantry, including the pen carriage, along the vertical guide rails.
+The Y-axis uses two stepper motors, one on each side of the gantry.
 
-For preliminary sizing, the same conservative belt resistance allowance of **5 N** is used.
+Both motors work together to move the complete gantry along the Y-axis.
 
-The pulley and belt specifications remain the same as the X-axis.
+### A. Total Y-axis Driving Force
 
-### A. Pulley Travel per Revolution
+Given:
 
-**Formula:**
+- Estimated belt resistance = 5 N
+- Moving gantry mass = 1 kg
+- Acceleration = 0.1 m/s²
+
+Acceleration force:
+
+$$
+F_a = m \times a
+$$
+
+$$
+F_a = 1 \times 0.1 = 0.1\ N
+$$
+
+Total driving force:
+
+$$
+F_Y = 5 + 0.1
+$$
+
+$$
+\boxed{F_Y = 5.1\ N}
+$$
+
+### B. Force Distribution Between Two Motors
+
+Since two motors are used to drive the Y-axis, the total force is assumed to be equally distributed.
+
+$$
+F_{\text{each}} = \frac{F_Y}{2}
+$$
+
+$$
+F_{\text{each}} = \frac{5.1}{2}
+$$
+
+$$
+\boxed{F_{\text{each}} = 2.55\ N}
+$$
+
+### C. Pulley Travel per Revolution
+
+Both Y-axis motors use identical 20-tooth GT2 pulleys.
 
 $$
 D = N \times P
 $$
 
-**Substituting:**
-
 $$
 D = 20 \times 2
 $$
 
-**Therefore:**
-
 $$
-\boxed{D = 40 \text{ mm/revolution}}
+\boxed{D = 40\ mm/revolution}
 $$
 
-### B. Motor Speed
+### D. Calculation of Motor Speed
 
-At the drawing speed of **25 mm/s**:
-
-**Formula:**
+At the proposed drawing speed of 25 mm/s:
 
 $$
 RPM = \frac{V \times 60}{D}
 $$
 
-**Substituting:**
-
 $$
 RPM = \frac{25 \times 60}{40}
 $$
-
-**Therefore:**
 
 $$
 \boxed{RPM = 37.5}
 $$
 
-### C. Required Driving Torque
-
-**Formula:**
+At the positioning speed of 50 mm/s:
 
 $$
-T = F \times r
+RPM = \frac{50 \times 60}{40}
 $$
 
-**Substituting:**
-
 $$
-T = 5 \times 0.00637
+\boxed{RPM = 75}
 $$
 
-**Therefore:**
+Both Y-axis motors must operate at the same speed to maintain gantry alignment.
+
+### E. Calculation of Required Driving Torque
+
+The pulley pitch radius is:
 
 $$
-T = 0.03185 \text{ N}\cdot\text{m}
+r = 0.006366\ m
 $$
 
-**With a safety factor of 3:**
+Required torque for each motor:
 
 $$
-T_d = 0.03185 \times 3
+T = F_{\text{each}} \times r
 $$
 
-**Final required driving torque:**
+$$
+T = 2.55 \times 0.006366
+$$
 
 $$
-\boxed{T_d = 0.09555 \text{ N}\cdot\text{m}}
+T = 0.01623\ N\cdot m
 $$
+
+Applying a safety factor of 3:
+
+$$
+T_d = 0.01623 \times 3
+$$
+
+$$
+T_d = 0.04869\ N\cdot m
+$$
+
+Converting into N·cm:
+
+$$
+T_d = 0.04869 \times 100
+$$
+
+$$
+\boxed{T_d = 4.87\ N\cdot cm}
+$$
+
+Therefore, the estimated design torque requirement for each Y-axis motor is 4.87 N·cm.
+
+---
 
 ## 7. Step Resolution and Positioning Accuracy
 
-The stepper motor provides controlled movement by rotating in small angular steps.
+The stepper motors provide controlled movement by rotating through small angular steps.
 
-**Given:**
+Given:
 
 - Step angle = 1.8°
-- Steps per revolution = 360° / 1.8°
+- Pulley travel per revolution = 40 mm
 
-**Calculation:**
+### A. Steps per Revolution
 
 $$
-N = \frac{360}{1.8} = 200
+N = \frac{360}{1.8}
 $$
 
-Therefore, the motor requires **200 full steps** for one revolution.
+$$
+\boxed{N = 200\ steps}
+$$
 
-### A. Linear Movement per Full Step
+Therefore, each motor requires 200 full steps to complete one revolution.
 
-**Formula:**
+### B. Linear Movement per Full Step
+
+Formula:
 
 $$
 \text{Movement per step} =
@@ -322,75 +439,75 @@ $$
 {\text{Steps per revolution}}
 $$
 
-**Substituting:**
+Substituting:
 
 $$
 = \frac{40}{200}
 $$
 
-**Therefore:**
-
 $$
-\boxed{0.2 \text{ mm/step}}
+\boxed{0.2\ mm/step}
 $$
 
-### B. Linear Movement Using 16x Microstepping
+### C. Linear Movement Using 16× Microstepping
 
-When a 16-microstep setting is used:
+The A4988 driver supports up to 1/16 microstepping.
 
-**Microsteps per revolution:**
-
-$$
-\text{Microsteps per revolution} = 200 \times 16
-$$
+Microsteps per revolution:
 
 $$
-= 3200
+200 \times 16 = 3200
 $$
 
-**Therefore:**
+Therefore:
 
 $$
-\text{Movement per microstep} = \frac{40}{3200}
+\text{Movement per microstep} =
+\frac{40}{3200}
 $$
 
-**Final result:**
-
 $$
-\boxed{0.0125 \text{ mm/microstep}}
+\boxed{0.0125\ mm/microstep}
 $$
 
-This is the theoretical commanded resolution. Actual drawing accuracy will depend on belt tension, mechanical alignment, backlash, and motor performance.
+This is the theoretical commanded resolution. Actual drawing accuracy depends on belt tension, mechanical alignment, backlash, motor torque and load.
 
-### C. Required Step Pulse Frequency
+### D. Required Step Pulse Frequency
 
-**At 25 mm/s:**
-
-**Formula:**
+At 16× microstepping:
 
 $$
-\text{Pulses per second} = 25 \times 80
+\text{Microsteps per mm} =
+\frac{3200}{40}
 $$
 
-**Therefore:**
-
 $$
-\boxed{2000 \text{ pulses/s}}
+= 80\ microsteps/mm
 $$
 
-**At 50 mm/s:**
+At a drawing speed of 25 mm/s:
 
 $$
-50 \times 80 = 4000 \text{ pulses/s}
+f = 25 \times 80
 $$
 
-**Therefore:**
-
 $$
-\boxed{4000 \text{ pulses/s}}
+\boxed{f = 2000\ pulses/s}
 $$
 
-The controller must generate these step pulses to achieve the selected movement speeds.
+At a positioning speed of 50 mm/s:
+
+$$
+f = 50 \times 80
+$$
+
+$$
+\boxed{f = 4000\ pulses/s}
+$$
+
+Therefore, the controller must generate approximately 2000 pulses/s during drawing and 4000 pulses/s during positioning for each moving axis motor.
+
+For the two Y-axis motors, the ESP32 must generate synchronized step pulses.
 
 ---
 
@@ -403,171 +520,484 @@ The servo motor controls the vertical movement of the drawing pen.
 The following assumptions are used:
 
 | Parameter | Value |
-|---|---|
+|---|---:|
 | Assumed pen-lifting force | 2 N |
 | Servo horn effective length | 20 mm |
 | Safety factor | 3 |
+| Servo supply | 5 V regulated |
 
 ### A. Calculation of Required Servo Torque
 
-**Formula:**
+Formula:
 
 $$
 T = F \times L
 $$
 
-**Where:**
+Where:
 
-- F = 2 N
-- L = 20 mm = 0.02 m
+- $F = 2\ N$
+- $L = 20\ mm = 0.02\ m$
 
-**Substituting:**
+Substituting:
 
 $$
 T = 2 \times 0.02
 $$
 
-**Therefore:**
-
 $$
-T = 0.04 \text{ N}\cdot\text{m}
+\boxed{T = 0.04\ N\cdot m}
 $$
 
 ### B. Applying the Safety Factor
-
-**Given safety factor = 3**
 
 $$
 T_d = 0.04 \times 3
 $$
 
-**Final required servo torque:**
-
 $$
-\boxed{T_d = 0.12 \text{ N}\cdot\text{m}}
+\boxed{T_d = 0.12\ N\cdot m}
 $$
 
-Conversion into kg·cm
+Converting into kgf·cm:
 
-The calculated design torque is:
-
-[
-T_d = 0.12 \text{ N·m}
-]
-
-Converting into kg·cm:
-
-[
+$$
 T_d = \frac{0.12}{0.0981}
-]
+$$
 
-[
-\boxed{T_d = 1.22 \text{ kg·cm}}
-]
+$$
+\boxed{T_d = 1.22\ kgf\cdot cm}
+$$
 
-The MG90S provides approximately 1.8 kg·cm stall torque at 4.8 V, according to its manufacturer's specifications.
+The official TowerPro MG90S specification gives a stall torque of approximately 1.8 kgf·cm at 4.8 V.
 
-Therefore, it is a suitable preliminary selection for the pen-lifting mechanism, provided the linkage is designed correctly and the servo is not operated continuously near stall torque.
+Since:
+
+$$
+1.8 > 1.22
+$$
+
+The MG90S is considered a suitable preliminary selection for the pen-lifting mechanism, subject to verifying the actual linkage load.
 
 ---
 
-9. Motor Driver Selection
+## 9. Motor Driver Selection
 
-Motor drivers are required to control the direction, speed and current supplied to the motors.
+Motor drivers are required to control the direction, speed and current supplied to the stepper motors.
 
-A. Recommended Motor Drivers
+Since the machine uses three NEMA 17 stepper motors, three independent stepper motor drivers are required.
 
-The following motor drivers are selected for the proposed drawing machine:
+### A. Recommended Motor Drivers
 
-Motor| Recommended Driver| Quantity
-X-axis NEMA 17| A4988 / Suitable stepper driver| 1
-Y-axis NEMA 17| A4988 / Suitable stepper driver| 1
-MG90S Servo| ESP32 PWM control with external power supply| 1
+| Motor | Recommended Driver | Quantity |
+|---|---|---:|
+| X-axis NEMA 17 | A4988 | 1 |
+| Y-axis left NEMA 17 | A4988 | 1 |
+| Y-axis right NEMA 17 | A4988 | 1 |
+| MG90S servo | ESP32 PWM control | 1 |
 
-B. Motor Driver Specifications
+The two Y-axis drivers receive synchronized control signals from the ESP32.
 
-The A4988 stepper motor driver is used to control the X-axis and Y-axis NEMA 17 stepper motors.
+### B. A4988 Driver Specifications
 
-The A4988 supports full-step through 1/16 microstepping and adjustable current limiting.
+| Parameter | Specification |
+|---|---|
+| Driver model | A4988 |
+| Motor supply voltage | 8–35 V |
+| Logic supply voltage | 3–5.5 V |
+| Microstepping | Up to 1/16 |
+| Current control | Adjustable |
+| Number required | 3 |
 
-Its practical current capability depends on cooling. Pololu recommends additional cooling above approximately 1 A per phase for its carrier board.
+The A4988 provides current regulation and supports microstepping, making it suitable for controlling the three stepper motors.
 
-Therefore, the selected driver's current rating must match the actual stepper motor specifications.
+> **Important driver selection consideration:**  
+> The A4988 IC has a maximum output rating of 2 A per coil, but the practical current capability of commonly available carrier boards is limited by heat dissipation. Additional cooling is generally required above approximately 1 A per phase on standard carriers.
+>
+> Therefore, the actual NEMA 17 phase current must be checked before purchasing the drivers. If the selected motors require more current than the A4988 carrier can safely provide, a higher-current driver should be selected.
 
-The MG90S servo motor is controlled directly through the ESP32 PWM signal, using an external power supply.
+---
 
-This arrangement allows independent control of the two-axis movement and vertical pen-lifting mechanism.
+## 10. Power Supply / Adapter Sizing and Selection
 
-10. Power Supply Selection
+The Scribble Bot requires a stable DC power supply to operate three NEMA 17 stepper motors, one MG90S servo motor and an ESP32 controller.
 
-The proposed electrical arrangement is shown below:
+A separate regulated supply arrangement is proposed for the stepper motor system and the servo motor.
 
-A. Recommended Power Supply
+### A. Recommended Main Power Supply
 
-Component| Recommended Supply
-X-axis stepper motor| 12 V motor supply
-Y-axis stepper motor| 12 V motor supply
-MG90S servo| Regulated 5 V supply
-ESP32 controller| Regulated 5 V input
-Stepper drivers| According to driver specifications
+The following adapter is proposed for the three stepper motor drivers.
 
-B. Power Supply Requirements
+| Parameter | Selected Specification |
+|---|---|
+| Adapter type | Regulated DC SMPS |
+| Input voltage | 230 V AC, 50 Hz |
+| Output voltage | 12 V DC |
+| Output current | 5 A |
+| Maximum output power | 60 W |
+| Quantity | 1 |
+| Application | Three stepper motor drivers |
 
-A 12 V, 5 A power supply is a practical starting point for investigating the two-stepper system, subject to the actual motor and driver current requirements.
+### B. Calculation of Main Adapter Power
 
-A separate regulated 5 V, approximately 1–2 A power supply is recommended for the servo and should be selected after checking its peak current.
+The output power of a DC adapter is calculated using:
 
-C. Electrical Safety and Grounding
-
-The ESP32 and driver system should have a common ground.
-
-The servo must not be powered directly from an ESP32 GPIO pin. Instead, it should receive power from a separate regulated 5 V supply.
-
-Proper power distribution and grounding help ensure reliable operation of the drawing machine and prevent controller instability.
-
-## 11. Mechanical Power Calculation
-
-Mechanical power is calculated using:
-
-$$P = F \times V$$
+$$
+P = V \times I
+$$
 
 Where:
 
-- $F = 5\ \text{N}$ (assumed belt resistance)
-- $V = 25\ \text{mm/s} = 0.025\ \text{m/s}$
+- $P$ = Output power
+- $V$ = Output voltage
+- $I$ = Output current
 
-$$P = 5 \times 0.025$$
+Given:
 
-$$\boxed{P = 0.125\ \text{W}}$$
+$$
+V = 12\ V
+$$
 
-This is the estimated mechanical power required at the belt during drawing, before applying the safety factor.
+$$
+I = 5\ A
+$$
+
+Substituting:
+
+$$
+P = 12 \times 5
+$$
+
+$$
+\boxed{P = 60\ W}
+$$
+
+Therefore, the selected 12 V, 5 A adapter provides a maximum output power of 60 W.
+
+### C. Preliminary Power Estimation for Three Stepper Motors
+
+Since the exact motor winding specifications have not yet been finalized, the following values are used only as an illustrative electrical sizing assumption.
+
+Assumed specifications for each NEMA 17:
+
+| Parameter | Assumed Value |
+|---|---:|
+| Phase current | 1 A |
+| Winding resistance | 3 Ω |
+| Number of energized phases for conservative copper-loss estimate | 2 |
+
+Copper power loss per motor:
+
+$$
+P_m = 2I^2R
+$$
+
+Substituting:
+
+$$
+P_m = 2 \times 1^2 \times 3
+$$
+
+$$
+\boxed{P_m = 6\ W}
+$$
+
+For three motors:
+
+$$
+P_{\text{total}} = 3 \times 6
+$$
+
+$$
+\boxed{P_{\text{total}} = 18\ W}
+$$
+
+Assuming 85% driver conversion efficiency for preliminary estimation:
+
+$$
+P_{\text{input}} = \frac{P_{\text{total}}}{\eta}
+$$
+
+$$
+P_{\text{input}} = \frac{18}{0.85}
+$$
+
+$$
+\boxed{P_{\text{input}} = 21.18\ W}
+$$
+
+The estimated current drawn from the 12 V supply is:
+
+$$
+I = \frac{P}{V}
+$$
+
+$$
+I = \frac{21.18}{12}
+$$
+
+$$
+\boxed{I = 1.77\ A}
+$$
+
+Applying a design margin of 1.5:
+
+$$
+I_d = 1.77 \times 1.5
+$$
+
+$$
+\boxed{I_d = 2.65\ A}
+$$
+
+Thus, under these illustrative assumptions, the estimated stepper motor supply requirement is approximately 2.65 A.
+
+A 12 V, 5 A adapter provides sufficient preliminary capacity for this example.
+
+### D. Servo Motor Power Supply
+
+The MG90S servo motor requires a regulated low-voltage supply.
+
+A separate regulated 5 V, 2 A supply is proposed.
+
+$$
+P = V \times I
+$$
+
+$$
+P = 5 \times 2
+$$
+
+$$
+\boxed{P = 10\ W}
+$$
+
+Therefore, the proposed servo supply provides a maximum output power of 10 W.
+
+The servo is powered separately to reduce the effect of sudden current demand during movement on the ESP32 and stepper motor control circuits.
+
+The actual servo current should be checked under operating load because it varies with mechanical load and movement.
+
+### E. ESP32 Power Supply
+
+The ESP32 development board requires a regulated supply appropriate to its board specifications.
+
+A DC-DC buck converter can be used to reduce the 12 V main supply to 5 V.
+
+Proposed arrangement:
+
+| Parameter | Value |
+|---|---|
+| Converter type | DC-DC buck converter |
+| Input voltage | 12 V |
+| Output voltage | 5 V |
+| Proposed output current rating | 1 A |
+| Application | ESP32 development board |
+
+The ESP32 GPIO pins operate at 3.3 V logic levels. The 5 V supply must not be connected directly to GPIO pins.
+
+### F. Overall Power Supply Arrangement
+
+| Component | Supply Voltage | Power Source |
+|---|---|---|
+| X-axis NEMA 17 | 12 V driver input | Main SMPS |
+| Y-axis left NEMA 17 | 12 V driver input | Main SMPS |
+| Y-axis right NEMA 17 | 12 V driver input | Main SMPS |
+| MG90S servo | 5 V regulated | Separate 5 V supply |
+| ESP32 | 5 V regulated input | 12 V to 5 V buck converter |
+| Three A4988 drivers | 12 V motor input | Main SMPS |
+
+The grounds of the ESP32, stepper drivers and servo supply must be connected together to provide a common reference for the control signals.
+
+> **Important:** The servo must never be powered through an ESP32 GPIO pin.
+
+---
+
+## 11. Justification for Selecting a 12 V Adapter Instead of a 5 V Adapter
+
+A 12 V adapter is selected for the stepper motor power supply because it provides suitable operating conditions for the A4988 drivers and better voltage headroom for stepper motor operation.
+
+### 1. Compatibility with A4988 Motor Drivers
+
+The A4988 driver supports a motor supply voltage range of 8–35 V.
+
+Therefore, a 12 V supply falls within the driver's specified operating range, whereas a 5 V supply is below its minimum operating voltage.
+
+### 2. Better Stepper Motor Performance
+
+Stepper motors have inductive windings. When motor speed increases, the current in the windings must rise and fall rapidly.
+
+A higher driver supply voltage helps the driver overcome winding inductance and regulate the required current more quickly.
+
+This helps maintain motor torque at higher speeds.
+
+### 3. Improved Suitability for the Belt-Driven Mechanism
+
+The Scribble Bot uses GT2 timing belts and pulleys for linear movement.
+
+The stepper motors must provide consistent movement during drawing and positioning.
+
+A 12 V supply provides better voltage headroom for the drivers to control the motors at the proposed operating speeds.
+
+### 4. Support for Three Stepper Motors
+
+The machine uses three independent stepper motor drivers.
+
+A common 12 V supply can distribute power to all three drivers, provided its current and power ratings are sufficient for the actual motor loads.
+
+### 5. Future Expansion
+
+A 12 V supply also allows additional low-voltage components to be powered through suitable DC-DC converters, if required.
+
+### Comparison Between 5 V and 12 V Adapters
+
+| Parameter | 5 V Adapter | 12 V Adapter |
+|---|---|---|
+| A4988 motor supply compatibility | Not suitable | Suitable |
+| Voltage headroom | Low | Higher |
+| High-speed stepper operation | Limited | Better potential |
+| Suitable for proposed stepper system | No | Yes |
+| Recommended application | Regulated low-voltage electronics | Stepper motor drivers |
+
+### Selected Power Supply
+
+**12 V, 5 A regulated DC SMPS adapter**
+
+Therefore, a 12 V adapter is selected for the three stepper motor drivers because it satisfies the A4988 motor driver voltage requirements and provides suitable voltage headroom for controlling the NEMA 17 motors.
+
+The MG90S servo is supplied separately with regulated 5 V power.
+
+---
+
+## 12. Mechanical Power Calculation
+
+Mechanical power is calculated using:
+
+$$
+P = F \times V
+$$
+
+Where:
+
+- $P$ = Mechanical power
+- $F$ = Driving force
+- $V$ = Linear velocity
+
+### A. X-axis Mechanical Power
+
+Given:
+
+$$
+F_X = 5.1\ N
+$$
+
+$$
+V = 25\ mm/s = 0.025\ m/s
+$$
+
+Substituting:
+
+$$
+P_X = 5.1 \times 0.025
+$$
+
+$$
+\boxed{P_X = 0.1275\ W}
+$$
+
+### B. Y-axis Mechanical Power
+
+The total Y-axis driving force from both motors is 5.1 N.
+
+$$
+P_Y = F_Y \times V
+$$
+
+$$
+P_Y = 5.1 \times 0.025
+$$
+
+$$
+\boxed{P_Y = 0.1275\ W}
+$$
+
+This is the combined mechanical power delivered by both Y-axis motors.
+
+### C. Total Mechanical Power
+
+$$
+P_{\text{total}} = P_X + P_Y
+$$
+
+$$
+P_{\text{total}} = 0.1275 + 0.1275
+$$
+
+$$
+\boxed{P_{\text{total}} = 0.255\ W}
+$$
 
 With a safety factor of 3:
 
-$$P_d = 0.125 \times 3$$
+$$
+P_d = 0.255 \times 3
+$$
 
-$$\boxed{P_d = 0.375\ \text{W}}$$
+$$
+\boxed{P_d = 0.765\ W}
+$$
 
-This is not the electrical input power of the stepper motor. Electrical consumption is higher due to winding losses, driver losses and holding current.
+This is the estimated mechanical power requirement at the belts during simultaneous drawing movement.
 
-## 12. Final Motor Sizing and Selection Table
+---
 
-| Specification | X-axis | Y-axis | Pen lifting |
-|---|---:|---:|---:|
+## 13. Final Motor Sizing and Selection Table
+
+The following table summarizes the proposed motor selection based on the preliminary calculations.
+
+| Specification | X-axis | Y-axis (Each) | Pen Lifting |
+|---|---|---|---|
 | Motor model | NEMA 17 | NEMA 17 | MG90S |
 | Motor type | Stepper | Stepper | Servo |
-| Quantity | 1 | 1 | 1 |
-| Recommended torque | 40–45 N·cm holding | 40–45 N·cm holding | 1.8 kg·cm stall at 4.8 V |
+| Quantity | 1 | 2 | 1 |
+| Required design torque | 9.74 N·cm | 4.87 N·cm | 1.22 kgf·cm |
+| Proposed motor torque | 40–45 N·cm holding | 40–45 N·cm holding | 1.8 kgf·cm stall |
 | Step angle | 1.8° | 1.8° | Positional servo |
-| Operating speed | 37.5 RPM at drawing speed | 37.5 RPM at drawing speed | As required for pen lifting |
-| Supply | 12 V system | 12 V system | 4.8–6 V |
-| Driver | A4988 or equivalent | A4988 or equivalent | PWM control |
-| Function | Horizontal movement | Vertical movement | Pen lifting |
+| Pulley | GT2, 20 teeth | GT2, 20 teeth | Servo horn |
+| Operating speed | 37.5 RPM | 37.5 RPM | As required |
+| Driver | A4988 | A4988 | ESP32 PWM |
+| Supply | 12 V system | 12 V system | Regulated 5 V |
 
-## 13. Conclusion
+---
 
-The Scribble Bot requires two NEMA 17 bipolar stepper motors and one MG90S servo motor to perform its drawing operations. The stepper motors provide accurate horizontal and vertical movement through the GT2 belt-and-pulley mechanism, while the servo motor controls the upward and downward movement of the pen.
+## 14. Final Power Supply Selection Table
 
-Based on the preliminary calculations, NEMA 17 stepper motors with a holding torque of 40–45 N·cm are selected for both axes. An MG90S metal gear servo motor is selected for the pen-lifting mechanism.
+| Component | Selected Specification | Quantity |
+|---|---|---:|
+| Main adapter | 12 V, 5 A, 60 W SMPS | 1 |
+| Stepper motor driver | A4988 or suitable equivalent | 3 |
+| Servo power supply | Regulated 5 V, 2 A | 1 |
+| DC-DC buck converter | 12 V to 5 V, 1 A output | 1 |
+| Controller | ESP32 | 1 |
 
-The proposed drawing speed is 25 mm/s, with a positioning speed of 50 mm/s. These values provide a starting point for testing and calibration. Final motor performance and torque requirements will be verified after measuring the actual gantry weight and testing the completed mechanism.
+---
+
+## 15. Conclusion
+
+The Scribble Bot uses three NEMA 17 bipolar stepper motors and one MG90S metal gear servo motor to perform its drawing operations.
+
+Two NEMA 17 stepper motors are used for Y-axis movement, driving both sides of the horizontal gantry simultaneously. The third NEMA 17 stepper motor controls the horizontal movement of the pen carriage along the X-axis. The MG90S servo motor is used for raising and lowering the drawing pen.
+
+Based on the preliminary calculations, the X-axis requires an estimated design torque of 9.74 N·cm, while each Y-axis motor requires approximately 4.87 N·cm under the assumed equal-load-sharing condition. NEMA 17 motors with a proposed holding torque of 40–45 N·cm are selected for the three axes.
+
+The GT2 timing belt system with 20-tooth pulleys provides a theoretical linear movement of 40 mm per motor revolution. With 16× microstepping, the theoretical commanded resolution is 0.0125 mm per microstep.
+
+For the electrical system, a regulated 12 V, 5 A SMPS adapter is proposed as the main supply for the three stepper motor drivers. A separate regulated 5 V, 2 A supply is proposed for the MG90S servo, while a 12 V to 5 V buck converter powers the ESP32.
+
+The 12 V supply is selected because it is compatible with the A4988 motor driver voltage requirements and provides suitable voltage headroom for stepper motor operation.
+
+The proposed drawing speed is 25 mm/s, with a positioning speed of 50 mm/s. These values provide a starting point for testing and calibration.
+
+Final motor performance, adapter capacity and positioning accuracy will be verified after measuring the actual gantry weight, motor specifications and operating current of the completed mechanism.
+
+---
