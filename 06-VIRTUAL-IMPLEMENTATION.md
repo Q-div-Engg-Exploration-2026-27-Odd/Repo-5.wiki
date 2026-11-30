@@ -25,8 +25,11 @@ The primary objective is to verify the proposed design, improve its functionalit
 
 <img width="840" height="1094" alt="image" src="https://github.com/user-attachments/assets/9cb26f8d-21de-4875-932a-4cb8c57bb2b0" />
 
+<img width="747" height="442" alt="Screenshot 2026-11-30 115511" src="https://github.com/user-attachments/assets/b7a20e89-3c1b-412f-9bf2-969bdcc2df33" />
 
+<img width="825" height="757" alt="Screenshot 2026-11-30 115601" src="https://github.com/user-attachments/assets/d8163f98-7b03-461e-8106-8454592f9dbe" />
 
+<img width="395" height="660" alt="Screenshot 2026-11-30 115618" src="https://github.com/user-attachments/assets/af9ae52e-0fef-48d7-b6f3-8fc403727173" />
 
 ## 6.3 3D IMPLEMENTATION 
 
